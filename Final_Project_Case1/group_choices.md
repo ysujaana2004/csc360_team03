@@ -2,4 +2,4 @@
 
 | Member | Use case | Individual report |
 | --- | --- | --- |
-| [Your name] | 1 — AI lecture captions | `final_project/use_case_1.md` |
+| Patience Divine Aimee IZERE | 1 — AI lecture captions | `Final_Project_Case1/use_case_1.md` |

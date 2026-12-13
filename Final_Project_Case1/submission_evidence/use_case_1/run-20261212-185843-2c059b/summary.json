@@ -1,0 +1,171 @@
+{
+  "active_ai_worker_calls_at_stop": 0,
+  "case": 1,
+  "counts": {
+    "accepted_submissions": 128,
+    "ai_worker_completions": 128,
+    "ai_worker_starts": 128,
+    "completed": 105,
+    "entered_attempt-timeout": 128,
+    "entered_circuit-breaker": 128,
+    "entered_deadline": 128,
+    "entered_queue": 128,
+    "entered_rate-limit": 128,
+    "entered_retry": 128,
+    "expired_jobs_discarded": 112,
+    "late_ai_worker_completions": 23,
+    "offered": 240,
+    "owner_n0": 45,
+    "owner_n1": 33,
+    "owner_n2": 27,
+    "peak_ai_worker_active": 3,
+    "peak_queue:all": 2,
+    "submitted": 240,
+    "timed-out": 135,
+    "transport_attempts": 128
+  },
+  "exploratory": false,
+  "fault_order": [
+    "surge"
+  ],
+  "latency": {
+    "note": "Caller outcomes, including failures; pending work is reported separately.",
+    "p50": 0.35,
+    "p95": 0.35,
+    "samples": 240,
+    "unit": "simulated seconds"
+  },
+  "messaging": {
+    "counters": {
+      "deliveries": 667,
+      "handled_execution": 240,
+      "peak_outbox": 0,
+      "peak_retained": 104,
+      "processed": 105,
+      "published": 345
+    },
+    "cursors": [
+      {
+        "partition": 0,
+        "position": 343,
+        "reader": "execution"
+      },
+      {
+        "partition": 1,
+        "position": 345,
+        "reader": "execution"
+      },
+      {
+        "partition": 2,
+        "position": 341,
+        "reader": "execution"
+      },
+      {
+        "partition": 0,
+        "position": 344,
+        "reader": "metrics"
+      },
+      {
+        "partition": 1,
+        "position": 345,
+        "reader": "metrics"
+      },
+      {
+        "partition": 2,
+        "position": 341,
+        "reader": "metrics"
+      }
+    ],
+    "duplicate_usage_charges": 0,
+    "outbox_pending": 0,
+    "reader_lag": [
+      {
+        "partition": 0,
+        "pending_records": 0,
+        "reader": "metrics"
+      },
+      {
+        "partition": 1,
+        "pending_records": 0,
+        "reader": "metrics"
+      },
+      {
+        "partition": 2,
+        "pending_records": 0,
+        "reader": "metrics"
+      },
+      {
+        "partition": 0,
+        "pending_records": 0,
+        "reader": "execution"
+      },
+      {
+        "partition": 1,
+        "pending_records": 0,
+        "reader": "execution"
+      },
+      {
+        "partition": 2,
+        "pending_records": 0,
+        "reader": "execution"
+      }
+    ],
+    "retained_events": 0,
+    "state": {
+      "metrics": {
+        "alpha:0.000:5.000": "13",
+        "alpha:10.000:15.000": "24",
+        "alpha:15.000:20.000": "24",
+        "alpha:5.000:10.000": "26",
+        "beta:0.000:5.000": "2",
+        "beta:10.000:15.000": "6",
+        "beta:15.000:20.000": "6",
+        "beta:5.000:10.000": "4"
+      }
+    },
+    "stored_results": 105,
+    "usage_charges": 0
+  },
+  "mitigation_order": [
+    "deadline",
+    "rate-limit",
+    "queue",
+    "retry",
+    "circuit-breaker",
+    "attempt-timeout"
+  ],
+  "pending_requests": 0,
+  "simulated_seconds": 50.0,
+  "tenant_counts": {
+    "alpha": {
+      "completed": 87,
+      "offered": 198,
+      "timed-out": 111
+    },
+    "beta": {
+      "completed": 18,
+      "offered": 42,
+      "timed-out": 24
+    }
+  },
+  "title": "AI lecture captions",
+  "week06": {
+    "keys": {
+      "n0": 105,
+      "n1": 105,
+      "n2": 105
+    },
+    "leaders": {
+      "n0": "n0",
+      "n1": "n0",
+      "n2": "n0"
+    },
+    "operations": 210,
+    "rpc_count": 1920,
+    "shared_labels": {
+      "n0": {},
+      "n1": {},
+      "n2": {}
+    }
+  }
+}

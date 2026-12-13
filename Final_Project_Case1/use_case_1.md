@@ -182,8 +182,8 @@ Fault schedules are added with repeated `--fault NAME@TIME` (or the `matrix` com
 
 ## 9. Individual contribution and sources
 
-I personally selected use case 1, chose the fault menu (`ai-worker-slow`, `surge`, `late-events`), designed the messaging/storage/protection configuration, ran all 48 assessed and probe experiments reported here (2 matrices × 16 runs plus ~20 single runs), wrote the analysis that produced every verdict above, and diagnosed the `allowed_lateness` and admission-capacity problems from the evidence.
+I personally selected use case 1, chose the fault menu (`ai-worker-slow`, `surge`, `late-events`), designed the messaging/storage/protection configuration, ran all assessed and probe experiments reported here (2 matrices × 16 runs plus ~20 single runs), wrote the analysis that produced every verdict above, and diagnosed the `allowed_lateness` and admission-capacity problems from the evidence.
 
 Sources: `final_project/README.md` (shared rules), `final_project/use_cases/use_case_1.md` (requirements), `final_project/FINAL_EXAM.md`, `final_project/TERMINOLOGY.md`, `final_project/REAL_AI_SERVICES.md`, the lab's `--help` output, and course readings on timeouts, retries/idempotency, load shedding, circuit breakers, temporal decoupling, delivery-vs-processing, and time-window/out-of-sequence event handling as named in the CLI fault menu.
 
-Evidence: `final_project/submission_evidence/use_case_1/` — assessed matrices `matrix-20261212-184420-dfa489` (no protections) and `matrix-20261212-184607-c6bd7e` (with protections), plus the single-run folders cited in §§3, 6, and 7.
+Evidence: `Final_Project_Case1/submission_evidence/use_case_1/` — assessed matrices `matrix-20261212-184420-dfa489` (no protections) and `matrix-20261212-184607-c6bd7e` (with protections), plus the single-run folders cited in §§3, 6, and 7. (Optional telemetry/observability files were omitted from this upload to keep the repo small; all files cited above are included.)

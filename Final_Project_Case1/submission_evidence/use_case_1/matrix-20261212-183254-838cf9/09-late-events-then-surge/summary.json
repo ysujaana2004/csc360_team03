@@ -1,0 +1,343 @@
+{
+  "active_ai_worker_calls_at_stop": 0,
+  "case": 1,
+  "counts": {
+    "accepted_submissions": 150,
+    "ai_worker_completions": 150,
+    "ai_worker_starts": 150,
+    "completed": 150,
+    "offered": 180,
+    "overloaded": 30,
+    "owner_n0": 59,
+    "owner_n1": 47,
+    "owner_n2": 44,
+    "peak_ai_worker_active": 4,
+    "runner_rejections": 30,
+    "submitted": 180,
+    "transport_attempts": 180
+  },
+  "exploratory": false,
+  "fault_order": [
+    "late-events",
+    "surge"
+  ],
+  "latency": {
+    "note": "Caller outcomes, including failures; pending work is reported separately.",
+    "p50": 0.109901,
+    "p95": 0.141971,
+    "samples": 180,
+    "unit": "simulated seconds"
+  },
+  "messaging": {
+    "counters": {
+      "archive_updates": 150,
+      "delayed_publications": 45,
+      "deliveries": 450,
+      "late_window_updates_dropped": 3,
+      "peak_outbox": 0,
+      "peak_retained": 150,
+      "processed": 300,
+      "published": 150,
+      "records_removed": 0,
+      "window_revisions": 22
+    },
+    "cursors": [
+      {
+        "partition": 0,
+        "position": 149,
+        "reader": "archive"
+      },
+      {
+        "partition": 1,
+        "position": 150,
+        "reader": "archive"
+      },
+      {
+        "partition": 2,
+        "position": 148,
+        "reader": "archive"
+      },
+      {
+        "partition": 0,
+        "position": 149,
+        "reader": "execution"
+      },
+      {
+        "partition": 1,
+        "position": 150,
+        "reader": "execution"
+      },
+      {
+        "partition": 2,
+        "position": 148,
+        "reader": "execution"
+      },
+      {
+        "partition": 0,
+        "position": 149,
+        "reader": "metrics"
+      },
+      {
+        "partition": 1,
+        "position": 150,
+        "reader": "metrics"
+      },
+      {
+        "partition": 2,
+        "position": 148,
+        "reader": "metrics"
+      }
+    ],
+    "duplicate_usage_charges": 0,
+    "outbox_pending": 0,
+    "reader_lag": [
+      {
+        "partition": 0,
+        "pending_records": 0,
+        "reader": "archive"
+      },
+      {
+        "partition": 1,
+        "pending_records": 0,
+        "reader": "archive"
+      },
+      {
+        "partition": 2,
+        "pending_records": 0,
+        "reader": "archive"
+      },
+      {
+        "partition": 0,
+        "pending_records": 0,
+        "reader": "metrics"
+      },
+      {
+        "partition": 1,
+        "pending_records": 0,
+        "reader": "metrics"
+      },
+      {
+        "partition": 2,
+        "pending_records": 0,
+        "reader": "metrics"
+      },
+      {
+        "partition": 0,
+        "pending_records": 0,
+        "reader": "execution"
+      },
+      {
+        "partition": 1,
+        "pending_records": 0,
+        "reader": "execution"
+      },
+      {
+        "partition": 2,
+        "pending_records": 0,
+        "reader": "execution"
+      }
+    ],
+    "retained_events": 150,
+    "state": {
+      "archive": {
+        "case-1-0000-0:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 0}, \"event_id\": \"case-1-0000-0:completed\", \"kind\": \"answer\", \"occurred\": 0.12724485470591299, \"request_id\": \"case-1-0000-0\", \"schema\": 1, \"sequence\": 0, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0001-0:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 1}, \"event_id\": \"case-1-0001-0:completed\", \"kind\": \"answer\", \"occurred\": 0.4468864013451374, \"request_id\": \"case-1-0001-0\", \"schema\": 1, \"sequence\": 5, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0002-0:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 2}, \"event_id\": \"case-1-0002-0:completed\", \"kind\": \"answer\", \"occurred\": 0.7644664582718819, \"request_id\": \"case-1-0002-0\", \"schema\": 1, \"sequence\": 10, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0003-0:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 3}, \"event_id\": \"case-1-0003-0:completed\", \"kind\": \"answer\", \"occurred\": 1.1003542246405056, \"request_id\": \"case-1-0003-0\", \"schema\": 1, \"sequence\": 15, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0004-0:completed": "{\"conversation\": \"beta-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 4}, \"event_id\": \"case-1-0004-0:completed\", \"kind\": \"answer\", \"occurred\": 1.4352758274685162, \"request_id\": \"case-1-0004-0\", \"schema\": 1, \"sequence\": 20, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0005-0:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 5}, \"event_id\": \"case-1-0005-0:completed\", \"kind\": \"answer\", \"occurred\": 1.808156695904603, \"request_id\": \"case-1-0005-0\", \"schema\": 1, \"sequence\": 25, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0006-0:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 6}, \"event_id\": \"case-1-0006-0:completed\", \"kind\": \"answer\", \"occurred\": 2.14286024506846, \"request_id\": \"case-1-0006-0\", \"schema\": 1, \"sequence\": 30, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0007-0:completed": "{\"conversation\": \"beta-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 7}, \"event_id\": \"case-1-0007-0:completed\", \"kind\": \"answer\", \"occurred\": 2.443234579077254, \"request_id\": \"case-1-0007-0\", \"schema\": 1, \"sequence\": 35, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0008-0:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 8}, \"event_id\": \"case-1-0008-0:completed\", \"kind\": \"answer\", \"occurred\": 2.7774737942235594, \"request_id\": \"case-1-0008-0\", \"schema\": 1, \"sequence\": 40, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0009-0:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 9}, \"event_id\": \"case-1-0009-0:completed\", \"kind\": \"answer\", \"occurred\": 3.123916807855798, \"request_id\": \"case-1-0009-0\", \"schema\": 1, \"sequence\": 45, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0010-0:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 10}, \"event_id\": \"case-1-0010-0:completed\", \"kind\": \"answer\", \"occurred\": 3.455625067687392, \"request_id\": \"case-1-0010-0\", \"schema\": 1, \"sequence\": 50, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0011-0:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 11}, \"event_id\": \"case-1-0011-0:completed\", \"kind\": \"answer\", \"occurred\": 3.7725526848819944, \"request_id\": \"case-1-0011-0\", \"schema\": 1, \"sequence\": 55, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0012-0:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 12}, \"event_id\": \"case-1-0012-0:completed\", \"kind\": \"answer\", \"occurred\": 4.111079064178086, \"request_id\": \"case-1-0012-0\", \"schema\": 1, \"sequence\": 60, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0013-0:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 13}, \"event_id\": \"case-1-0013-0:completed\", \"kind\": \"answer\", \"occurred\": 4.44372214918279, \"request_id\": \"case-1-0013-0\", \"schema\": 1, \"sequence\": 65, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0014-0:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 14}, \"event_id\": \"case-1-0014-0:completed\", \"kind\": \"answer\", \"occurred\": 4.774383299181331, \"request_id\": \"case-1-0014-0\", \"schema\": 1, \"sequence\": 70, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0015-0:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 15}, \"event_id\": \"case-1-0015-0:completed\", \"kind\": \"answer\", \"occurred\": 5.138006599787524, \"request_id\": \"case-1-0015-0\", \"schema\": 1, \"sequence\": 75, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0016-0:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 16}, \"event_id\": \"case-1-0016-0:completed\", \"kind\": \"answer\", \"occurred\": 5.476381726012977, \"request_id\": \"case-1-0016-0\", \"schema\": 1, \"sequence\": 80, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0017-0:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 17}, \"event_id\": \"case-1-0017-0:completed\", \"kind\": \"answer\", \"occurred\": 5.799009431285799, \"request_id\": \"case-1-0017-0\", \"schema\": 1, \"sequence\": 85, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0018-0:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 18}, \"event_id\": \"case-1-0018-0:completed\", \"kind\": \"answer\", \"occurred\": 6.097881948338277, \"request_id\": \"case-1-0018-0\", \"schema\": 1, \"sequence\": 90, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0019-0:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 19}, \"event_id\": \"case-1-0019-0:completed\", \"kind\": \"answer\", \"occurred\": 6.456838578466647, \"request_id\": \"case-1-0019-0\", \"schema\": 1, \"sequence\": 95, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0020-0:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 20}, \"event_id\": \"case-1-0020-0:completed\", \"kind\": \"answer\", \"occurred\": 6.796040844247803, \"request_id\": \"case-1-0020-0\", \"schema\": 1, \"sequence\": 100, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0021-0:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 21}, \"event_id\": \"case-1-0021-0:completed\", \"kind\": \"answer\", \"occurred\": 7.117897855902468, \"request_id\": \"case-1-0021-0\", \"schema\": 1, \"sequence\": 105, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0022-0:completed": "{\"conversation\": \"beta-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 22}, \"event_id\": \"case-1-0022-0:completed\", \"kind\": \"answer\", \"occurred\": 7.452090053529476, \"request_id\": \"case-1-0022-0\", \"schema\": 1, \"sequence\": 110, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0023-0:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 23}, \"event_id\": \"case-1-0023-0:completed\", \"kind\": \"answer\", \"occurred\": 7.79633828368928, \"request_id\": \"case-1-0023-0\", \"schema\": 1, \"sequence\": 115, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0024-0:completed": "{\"conversation\": \"beta-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 24}, \"event_id\": \"case-1-0024-0:completed\", \"kind\": \"answer\", \"occurred\": 8.135452389757265, \"request_id\": \"case-1-0024-0\", \"schema\": 1, \"sequence\": 120, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0025-0:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 25}, \"event_id\": \"case-1-0025-0:completed\", \"kind\": \"answer\", \"occurred\": 8.461428663695775, \"request_id\": \"case-1-0025-0\", \"schema\": 1, \"sequence\": 125, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0026-0:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 26}, \"event_id\": \"case-1-0026-0:completed\", \"kind\": \"answer\", \"occurred\": 8.77073298885418, \"request_id\": \"case-1-0026-0\", \"schema\": 1, \"sequence\": 130, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0027-0:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 27}, \"event_id\": \"case-1-0027-0:completed\", \"kind\": \"answer\", \"occurred\": 9.13287518344668, \"request_id\": \"case-1-0027-0\", \"schema\": 1, \"sequence\": 135, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0028-0:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 28}, \"event_id\": \"case-1-0028-0:completed\", \"kind\": \"answer\", \"occurred\": 9.448098919083728, \"request_id\": \"case-1-0028-0\", \"schema\": 1, \"sequence\": 140, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0029-0:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 29}, \"event_id\": \"case-1-0029-0:completed\", \"kind\": \"answer\", \"occurred\": 9.784227661912235, \"request_id\": \"case-1-0029-0\", \"schema\": 1, \"sequence\": 145, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0030-0:completed": "{\"conversation\": \"beta-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 30}, \"event_id\": \"case-1-0030-0:completed\", \"kind\": \"answer\", \"occurred\": 10.135325432216115, \"request_id\": \"case-1-0030-0\", \"schema\": 1, \"sequence\": 150, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0030-1:completed": "{\"conversation\": \"beta-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 31}, \"event_id\": \"case-1-0030-1:completed\", \"kind\": \"answer\", \"occurred\": 10.135325432216115, \"request_id\": \"case-1-0030-1\", \"schema\": 1, \"sequence\": 151, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0030-2:completed": "{\"conversation\": \"beta-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 32}, \"event_id\": \"case-1-0030-2:completed\", \"kind\": \"answer\", \"occurred\": 10.135325432216115, \"request_id\": \"case-1-0030-2\", \"schema\": 1, \"sequence\": 152, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0030-3:completed": "{\"conversation\": \"beta-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 33}, \"event_id\": \"case-1-0030-3:completed\", \"kind\": \"answer\", \"occurred\": 10.135325432216115, \"request_id\": \"case-1-0030-3\", \"schema\": 1, \"sequence\": 153, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0031-0:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 35}, \"event_id\": \"case-1-0031-0:completed\", \"kind\": \"answer\", \"occurred\": 10.449267566159495, \"request_id\": \"case-1-0031-0\", \"schema\": 1, \"sequence\": 155, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0031-1:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 36}, \"event_id\": \"case-1-0031-1:completed\", \"kind\": \"answer\", \"occurred\": 10.449267566159495, \"request_id\": \"case-1-0031-1\", \"schema\": 1, \"sequence\": 156, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0031-2:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 37}, \"event_id\": \"case-1-0031-2:completed\", \"kind\": \"answer\", \"occurred\": 10.449267566159495, \"request_id\": \"case-1-0031-2\", \"schema\": 1, \"sequence\": 157, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0031-3:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 38}, \"event_id\": \"case-1-0031-3:completed\", \"kind\": \"answer\", \"occurred\": 10.449267566159495, \"request_id\": \"case-1-0031-3\", \"schema\": 1, \"sequence\": 158, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0032-0:completed": "{\"conversation\": \"beta-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 40}, \"event_id\": \"case-1-0032-0:completed\", \"kind\": \"answer\", \"occurred\": 10.808637764456938, \"request_id\": \"case-1-0032-0\", \"schema\": 1, \"sequence\": 160, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0032-1:completed": "{\"conversation\": \"beta-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 41}, \"event_id\": \"case-1-0032-1:completed\", \"kind\": \"answer\", \"occurred\": 10.808637764456938, \"request_id\": \"case-1-0032-1\", \"schema\": 1, \"sequence\": 161, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0032-2:completed": "{\"conversation\": \"beta-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 42}, \"event_id\": \"case-1-0032-2:completed\", \"kind\": \"answer\", \"occurred\": 10.808637764456938, \"request_id\": \"case-1-0032-2\", \"schema\": 1, \"sequence\": 162, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0032-3:completed": "{\"conversation\": \"beta-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 43}, \"event_id\": \"case-1-0032-3:completed\", \"kind\": \"answer\", \"occurred\": 10.808637764456938, \"request_id\": \"case-1-0032-3\", \"schema\": 1, \"sequence\": 163, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0033-0:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 45}, \"event_id\": \"case-1-0033-0:completed\", \"kind\": \"answer\", \"occurred\": 11.107133929607338, \"request_id\": \"case-1-0033-0\", \"schema\": 1, \"sequence\": 165, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0033-1:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 46}, \"event_id\": \"case-1-0033-1:completed\", \"kind\": \"answer\", \"occurred\": 11.107133929607338, \"request_id\": \"case-1-0033-1\", \"schema\": 1, \"sequence\": 166, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0033-2:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 47}, \"event_id\": \"case-1-0033-2:completed\", \"kind\": \"answer\", \"occurred\": 11.107133929607338, \"request_id\": \"case-1-0033-2\", \"schema\": 1, \"sequence\": 167, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0033-3:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 48}, \"event_id\": \"case-1-0033-3:completed\", \"kind\": \"answer\", \"occurred\": 11.107133929607338, \"request_id\": \"case-1-0033-3\", \"schema\": 1, \"sequence\": 168, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0034-0:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 50}, \"event_id\": \"case-1-0034-0:completed\", \"kind\": \"answer\", \"occurred\": 11.457611261512483, \"request_id\": \"case-1-0034-0\", \"schema\": 1, \"sequence\": 170, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0034-1:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 51}, \"event_id\": \"case-1-0034-1:completed\", \"kind\": \"answer\", \"occurred\": 11.457611261512483, \"request_id\": \"case-1-0034-1\", \"schema\": 1, \"sequence\": 171, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0034-2:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 52}, \"event_id\": \"case-1-0034-2:completed\", \"kind\": \"answer\", \"occurred\": 11.457611261512483, \"request_id\": \"case-1-0034-2\", \"schema\": 1, \"sequence\": 172, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0034-3:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 53}, \"event_id\": \"case-1-0034-3:completed\", \"kind\": \"answer\", \"occurred\": 11.457611261512483, \"request_id\": \"case-1-0034-3\", \"schema\": 1, \"sequence\": 173, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0035-0:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 55}, \"event_id\": \"case-1-0035-0:completed\", \"kind\": \"answer\", \"occurred\": 11.782776098720682, \"request_id\": \"case-1-0035-0\", \"schema\": 1, \"sequence\": 175, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0035-1:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 56}, \"event_id\": \"case-1-0035-1:completed\", \"kind\": \"answer\", \"occurred\": 11.782776098720682, \"request_id\": \"case-1-0035-1\", \"schema\": 1, \"sequence\": 176, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0035-2:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 57}, \"event_id\": \"case-1-0035-2:completed\", \"kind\": \"answer\", \"occurred\": 11.782776098720682, \"request_id\": \"case-1-0035-2\", \"schema\": 1, \"sequence\": 177, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0035-3:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 58}, \"event_id\": \"case-1-0035-3:completed\", \"kind\": \"answer\", \"occurred\": 11.782776098720682, \"request_id\": \"case-1-0035-3\", \"schema\": 1, \"sequence\": 178, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0036-0:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 60}, \"event_id\": \"case-1-0036-0:completed\", \"kind\": \"answer\", \"occurred\": 12.141748700425204, \"request_id\": \"case-1-0036-0\", \"schema\": 1, \"sequence\": 180, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0036-1:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 61}, \"event_id\": \"case-1-0036-1:completed\", \"kind\": \"answer\", \"occurred\": 12.141748700425204, \"request_id\": \"case-1-0036-1\", \"schema\": 1, \"sequence\": 181, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0036-2:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 62}, \"event_id\": \"case-1-0036-2:completed\", \"kind\": \"answer\", \"occurred\": 12.141748700425204, \"request_id\": \"case-1-0036-2\", \"schema\": 1, \"sequence\": 182, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0036-3:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 63}, \"event_id\": \"case-1-0036-3:completed\", \"kind\": \"answer\", \"occurred\": 12.141748700425204, \"request_id\": \"case-1-0036-3\", \"schema\": 1, \"sequence\": 183, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0037-0:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 65}, \"event_id\": \"case-1-0037-0:completed\", \"kind\": \"answer\", \"occurred\": 12.458977785304972, \"request_id\": \"case-1-0037-0\", \"schema\": 1, \"sequence\": 185, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0037-1:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 66}, \"event_id\": \"case-1-0037-1:completed\", \"kind\": \"answer\", \"occurred\": 12.458977785304972, \"request_id\": \"case-1-0037-1\", \"schema\": 1, \"sequence\": 186, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0037-2:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 67}, \"event_id\": \"case-1-0037-2:completed\", \"kind\": \"answer\", \"occurred\": 12.458977785304972, \"request_id\": \"case-1-0037-2\", \"schema\": 1, \"sequence\": 187, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0037-3:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 68}, \"event_id\": \"case-1-0037-3:completed\", \"kind\": \"answer\", \"occurred\": 12.458977785304972, \"request_id\": \"case-1-0037-3\", \"schema\": 1, \"sequence\": 188, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0038-0:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 70}, \"event_id\": \"case-1-0038-0:completed\", \"kind\": \"answer\", \"occurred\": 12.805844251149448, \"request_id\": \"case-1-0038-0\", \"schema\": 1, \"sequence\": 190, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0038-1:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 71}, \"event_id\": \"case-1-0038-1:completed\", \"kind\": \"answer\", \"occurred\": 12.805844251149448, \"request_id\": \"case-1-0038-1\", \"schema\": 1, \"sequence\": 191, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0038-2:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 72}, \"event_id\": \"case-1-0038-2:completed\", \"kind\": \"answer\", \"occurred\": 12.805844251149448, \"request_id\": \"case-1-0038-2\", \"schema\": 1, \"sequence\": 192, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0038-3:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 73}, \"event_id\": \"case-1-0038-3:completed\", \"kind\": \"answer\", \"occurred\": 12.805844251149448, \"request_id\": \"case-1-0038-3\", \"schema\": 1, \"sequence\": 193, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0039-0:completed": "{\"conversation\": \"beta-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 75}, \"event_id\": \"case-1-0039-0:completed\", \"kind\": \"answer\", \"occurred\": 13.134297909817436, \"request_id\": \"case-1-0039-0\", \"schema\": 1, \"sequence\": 195, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0039-1:completed": "{\"conversation\": \"beta-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 76}, \"event_id\": \"case-1-0039-1:completed\", \"kind\": \"answer\", \"occurred\": 13.134297909817436, \"request_id\": \"case-1-0039-1\", \"schema\": 1, \"sequence\": 196, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0039-2:completed": "{\"conversation\": \"beta-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 77}, \"event_id\": \"case-1-0039-2:completed\", \"kind\": \"answer\", \"occurred\": 13.134297909817436, \"request_id\": \"case-1-0039-2\", \"schema\": 1, \"sequence\": 197, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0039-3:completed": "{\"conversation\": \"beta-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 78}, \"event_id\": \"case-1-0039-3:completed\", \"kind\": \"answer\", \"occurred\": 13.134297909817436, \"request_id\": \"case-1-0039-3\", \"schema\": 1, \"sequence\": 198, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0040-0:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 80}, \"event_id\": \"case-1-0040-0:completed\", \"kind\": \"answer\", \"occurred\": 13.43430311383143, \"request_id\": \"case-1-0040-0\", \"schema\": 1, \"sequence\": 200, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0040-1:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 81}, \"event_id\": \"case-1-0040-1:completed\", \"kind\": \"answer\", \"occurred\": 13.43430311383143, \"request_id\": \"case-1-0040-1\", \"schema\": 1, \"sequence\": 201, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0040-2:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 82}, \"event_id\": \"case-1-0040-2:completed\", \"kind\": \"answer\", \"occurred\": 13.43430311383143, \"request_id\": \"case-1-0040-2\", \"schema\": 1, \"sequence\": 202, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0040-3:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 83}, \"event_id\": \"case-1-0040-3:completed\", \"kind\": \"answer\", \"occurred\": 13.43430311383143, \"request_id\": \"case-1-0040-3\", \"schema\": 1, \"sequence\": 203, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0041-0:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 85}, \"event_id\": \"case-1-0041-0:completed\", \"kind\": \"answer\", \"occurred\": 13.765899352227132, \"request_id\": \"case-1-0041-0\", \"schema\": 1, \"sequence\": 205, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0041-1:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 86}, \"event_id\": \"case-1-0041-1:completed\", \"kind\": \"answer\", \"occurred\": 13.765899352227132, \"request_id\": \"case-1-0041-1\", \"schema\": 1, \"sequence\": 206, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0041-2:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 87}, \"event_id\": \"case-1-0041-2:completed\", \"kind\": \"answer\", \"occurred\": 13.765899352227132, \"request_id\": \"case-1-0041-2\", \"schema\": 1, \"sequence\": 207, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0041-3:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 88}, \"event_id\": \"case-1-0041-3:completed\", \"kind\": \"answer\", \"occurred\": 13.765899352227132, \"request_id\": \"case-1-0041-3\", \"schema\": 1, \"sequence\": 208, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0042-0:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 90}, \"event_id\": \"case-1-0042-0:completed\", \"kind\": \"answer\", \"occurred\": 14.112322575307152, \"request_id\": \"case-1-0042-0\", \"schema\": 1, \"sequence\": 210, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0042-1:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 91}, \"event_id\": \"case-1-0042-1:completed\", \"kind\": \"answer\", \"occurred\": 14.112322575307152, \"request_id\": \"case-1-0042-1\", \"schema\": 1, \"sequence\": 211, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0042-2:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 92}, \"event_id\": \"case-1-0042-2:completed\", \"kind\": \"answer\", \"occurred\": 14.112322575307152, \"request_id\": \"case-1-0042-2\", \"schema\": 1, \"sequence\": 212, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0042-3:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 93}, \"event_id\": \"case-1-0042-3:completed\", \"kind\": \"answer\", \"occurred\": 14.112322575307152, \"request_id\": \"case-1-0042-3\", \"schema\": 1, \"sequence\": 213, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0043-0:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 95}, \"event_id\": \"case-1-0043-0:completed\", \"kind\": \"answer\", \"occurred\": 14.436594050082746, \"request_id\": \"case-1-0043-0\", \"schema\": 1, \"sequence\": 215, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0043-1:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 96}, \"event_id\": \"case-1-0043-1:completed\", \"kind\": \"answer\", \"occurred\": 14.436594050082746, \"request_id\": \"case-1-0043-1\", \"schema\": 1, \"sequence\": 216, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0043-2:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 97}, \"event_id\": \"case-1-0043-2:completed\", \"kind\": \"answer\", \"occurred\": 14.436594050082746, \"request_id\": \"case-1-0043-2\", \"schema\": 1, \"sequence\": 217, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0043-3:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 98}, \"event_id\": \"case-1-0043-3:completed\", \"kind\": \"answer\", \"occurred\": 14.436594050082746, \"request_id\": \"case-1-0043-3\", \"schema\": 1, \"sequence\": 218, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0044-0:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 100}, \"event_id\": \"case-1-0044-0:completed\", \"kind\": \"answer\", \"occurred\": 14.763890709226642, \"request_id\": \"case-1-0044-0\", \"schema\": 1, \"sequence\": 220, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0044-1:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 101}, \"event_id\": \"case-1-0044-1:completed\", \"kind\": \"answer\", \"occurred\": 14.763890709226642, \"request_id\": \"case-1-0044-1\", \"schema\": 1, \"sequence\": 221, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0044-2:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 102}, \"event_id\": \"case-1-0044-2:completed\", \"kind\": \"answer\", \"occurred\": 14.763890709226642, \"request_id\": \"case-1-0044-2\", \"schema\": 1, \"sequence\": 222, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0044-3:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 103}, \"event_id\": \"case-1-0044-3:completed\", \"kind\": \"answer\", \"occurred\": 14.763890709226642, \"request_id\": \"case-1-0044-3\", \"schema\": 1, \"sequence\": 223, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0045-0:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 105}, \"event_id\": \"case-1-0045-0:completed\", \"kind\": \"answer\", \"occurred\": 15.103130423295882, \"request_id\": \"case-1-0045-0\", \"schema\": 1, \"sequence\": 225, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0045-1:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 106}, \"event_id\": \"case-1-0045-1:completed\", \"kind\": \"answer\", \"occurred\": 15.103130423295882, \"request_id\": \"case-1-0045-1\", \"schema\": 1, \"sequence\": 226, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0045-2:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 107}, \"event_id\": \"case-1-0045-2:completed\", \"kind\": \"answer\", \"occurred\": 15.103130423295882, \"request_id\": \"case-1-0045-2\", \"schema\": 1, \"sequence\": 227, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0045-3:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 108}, \"event_id\": \"case-1-0045-3:completed\", \"kind\": \"answer\", \"occurred\": 15.103130423295882, \"request_id\": \"case-1-0045-3\", \"schema\": 1, \"sequence\": 228, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0046-0:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 110}, \"event_id\": \"case-1-0046-0:completed\", \"kind\": \"answer\", \"occurred\": 15.446813178430691, \"request_id\": \"case-1-0046-0\", \"schema\": 1, \"sequence\": 230, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0046-1:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 111}, \"event_id\": \"case-1-0046-1:completed\", \"kind\": \"answer\", \"occurred\": 15.446813178430691, \"request_id\": \"case-1-0046-1\", \"schema\": 1, \"sequence\": 231, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0046-2:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 112}, \"event_id\": \"case-1-0046-2:completed\", \"kind\": \"answer\", \"occurred\": 15.446813178430691, \"request_id\": \"case-1-0046-2\", \"schema\": 1, \"sequence\": 232, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0046-3:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 113}, \"event_id\": \"case-1-0046-3:completed\", \"kind\": \"answer\", \"occurred\": 15.446813178430691, \"request_id\": \"case-1-0046-3\", \"schema\": 1, \"sequence\": 233, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0047-0:completed": "{\"conversation\": \"beta-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 115}, \"event_id\": \"case-1-0047-0:completed\", \"kind\": \"answer\", \"occurred\": 15.810335597308493, \"request_id\": \"case-1-0047-0\", \"schema\": 1, \"sequence\": 235, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0047-1:completed": "{\"conversation\": \"beta-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 116}, \"event_id\": \"case-1-0047-1:completed\", \"kind\": \"answer\", \"occurred\": 15.810335597308493, \"request_id\": \"case-1-0047-1\", \"schema\": 1, \"sequence\": 236, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0047-2:completed": "{\"conversation\": \"beta-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 117}, \"event_id\": \"case-1-0047-2:completed\", \"kind\": \"answer\", \"occurred\": 15.810335597308493, \"request_id\": \"case-1-0047-2\", \"schema\": 1, \"sequence\": 237, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0047-3:completed": "{\"conversation\": \"beta-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 118}, \"event_id\": \"case-1-0047-3:completed\", \"kind\": \"answer\", \"occurred\": 15.810335597308493, \"request_id\": \"case-1-0047-3\", \"schema\": 1, \"sequence\": 238, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0048-0:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 120}, \"event_id\": \"case-1-0048-0:completed\", \"kind\": \"answer\", \"occurred\": 16.100122463754698, \"request_id\": \"case-1-0048-0\", \"schema\": 1, \"sequence\": 240, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0048-1:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 121}, \"event_id\": \"case-1-0048-1:completed\", \"kind\": \"answer\", \"occurred\": 16.100122463754698, \"request_id\": \"case-1-0048-1\", \"schema\": 1, \"sequence\": 241, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0048-2:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 122}, \"event_id\": \"case-1-0048-2:completed\", \"kind\": \"answer\", \"occurred\": 16.100122463754698, \"request_id\": \"case-1-0048-2\", \"schema\": 1, \"sequence\": 242, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0048-3:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 123}, \"event_id\": \"case-1-0048-3:completed\", \"kind\": \"answer\", \"occurred\": 16.100122463754698, \"request_id\": \"case-1-0048-3\", \"schema\": 1, \"sequence\": 243, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0049-0:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 125}, \"event_id\": \"case-1-0049-0:completed\", \"kind\": \"answer\", \"occurred\": 16.442041664135758, \"request_id\": \"case-1-0049-0\", \"schema\": 1, \"sequence\": 245, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0049-1:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 126}, \"event_id\": \"case-1-0049-1:completed\", \"kind\": \"answer\", \"occurred\": 16.442041664135758, \"request_id\": \"case-1-0049-1\", \"schema\": 1, \"sequence\": 246, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0049-2:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 127}, \"event_id\": \"case-1-0049-2:completed\", \"kind\": \"answer\", \"occurred\": 16.442041664135758, \"request_id\": \"case-1-0049-2\", \"schema\": 1, \"sequence\": 247, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0049-3:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 128}, \"event_id\": \"case-1-0049-3:completed\", \"kind\": \"answer\", \"occurred\": 16.442041664135758, \"request_id\": \"case-1-0049-3\", \"schema\": 1, \"sequence\": 248, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0050-0:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 130}, \"event_id\": \"case-1-0050-0:completed\", \"kind\": \"answer\", \"occurred\": 16.76377526127684, \"request_id\": \"case-1-0050-0\", \"schema\": 1, \"sequence\": 250, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0050-1:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 131}, \"event_id\": \"case-1-0050-1:completed\", \"kind\": \"answer\", \"occurred\": 16.76377526127684, \"request_id\": \"case-1-0050-1\", \"schema\": 1, \"sequence\": 251, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0050-2:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 132}, \"event_id\": \"case-1-0050-2:completed\", \"kind\": \"answer\", \"occurred\": 16.76377526127684, \"request_id\": \"case-1-0050-2\", \"schema\": 1, \"sequence\": 252, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0050-3:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 133}, \"event_id\": \"case-1-0050-3:completed\", \"kind\": \"answer\", \"occurred\": 16.76377526127684, \"request_id\": \"case-1-0050-3\", \"schema\": 1, \"sequence\": 253, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0051-0:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 135}, \"event_id\": \"case-1-0051-0:completed\", \"kind\": \"answer\", \"occurred\": 17.103036921867158, \"request_id\": \"case-1-0051-0\", \"schema\": 1, \"sequence\": 255, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0051-1:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 136}, \"event_id\": \"case-1-0051-1:completed\", \"kind\": \"answer\", \"occurred\": 17.103036921867158, \"request_id\": \"case-1-0051-1\", \"schema\": 1, \"sequence\": 256, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0051-2:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 137}, \"event_id\": \"case-1-0051-2:completed\", \"kind\": \"answer\", \"occurred\": 17.103036921867158, \"request_id\": \"case-1-0051-2\", \"schema\": 1, \"sequence\": 257, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0051-3:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 138}, \"event_id\": \"case-1-0051-3:completed\", \"kind\": \"answer\", \"occurred\": 17.103036921867158, \"request_id\": \"case-1-0051-3\", \"schema\": 1, \"sequence\": 258, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0052-0:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 140}, \"event_id\": \"case-1-0052-0:completed\", \"kind\": \"answer\", \"occurred\": 17.45468258649837, \"request_id\": \"case-1-0052-0\", \"schema\": 1, \"sequence\": 260, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0052-1:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 141}, \"event_id\": \"case-1-0052-1:completed\", \"kind\": \"answer\", \"occurred\": 17.45468258649837, \"request_id\": \"case-1-0052-1\", \"schema\": 1, \"sequence\": 261, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0052-2:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 142}, \"event_id\": \"case-1-0052-2:completed\", \"kind\": \"answer\", \"occurred\": 17.45468258649837, \"request_id\": \"case-1-0052-2\", \"schema\": 1, \"sequence\": 262, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0052-3:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 143}, \"event_id\": \"case-1-0052-3:completed\", \"kind\": \"answer\", \"occurred\": 17.45468258649837, \"request_id\": \"case-1-0052-3\", \"schema\": 1, \"sequence\": 263, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0053-0:completed": "{\"conversation\": \"beta-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 145}, \"event_id\": \"case-1-0053-0:completed\", \"kind\": \"answer\", \"occurred\": 17.796084112390243, \"request_id\": \"case-1-0053-0\", \"schema\": 1, \"sequence\": 265, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0053-1:completed": "{\"conversation\": \"beta-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 146}, \"event_id\": \"case-1-0053-1:completed\", \"kind\": \"answer\", \"occurred\": 17.796084112390243, \"request_id\": \"case-1-0053-1\", \"schema\": 1, \"sequence\": 266, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0053-2:completed": "{\"conversation\": \"beta-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 147}, \"event_id\": \"case-1-0053-2:completed\", \"kind\": \"answer\", \"occurred\": 17.796084112390243, \"request_id\": \"case-1-0053-2\", \"schema\": 1, \"sequence\": 267, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0053-3:completed": "{\"conversation\": \"beta-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 148}, \"event_id\": \"case-1-0053-3:completed\", \"kind\": \"answer\", \"occurred\": 17.796084112390243, \"request_id\": \"case-1-0053-3\", \"schema\": 1, \"sequence\": 268, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0054-0:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 150}, \"event_id\": \"case-1-0054-0:completed\", \"kind\": \"answer\", \"occurred\": 18.104018017657648, \"request_id\": \"case-1-0054-0\", \"schema\": 1, \"sequence\": 270, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0054-1:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 151}, \"event_id\": \"case-1-0054-1:completed\", \"kind\": \"answer\", \"occurred\": 18.104018017657648, \"request_id\": \"case-1-0054-1\", \"schema\": 1, \"sequence\": 271, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0054-2:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 152}, \"event_id\": \"case-1-0054-2:completed\", \"kind\": \"answer\", \"occurred\": 18.104018017657648, \"request_id\": \"case-1-0054-2\", \"schema\": 1, \"sequence\": 272, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0054-3:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 153}, \"event_id\": \"case-1-0054-3:completed\", \"kind\": \"answer\", \"occurred\": 18.104018017657648, \"request_id\": \"case-1-0054-3\", \"schema\": 1, \"sequence\": 273, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0055-0:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 155}, \"event_id\": \"case-1-0055-0:completed\", \"kind\": \"answer\", \"occurred\": 18.466727968117564, \"request_id\": \"case-1-0055-0\", \"schema\": 1, \"sequence\": 275, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0055-1:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 156}, \"event_id\": \"case-1-0055-1:completed\", \"kind\": \"answer\", \"occurred\": 18.466727968117564, \"request_id\": \"case-1-0055-1\", \"schema\": 1, \"sequence\": 276, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0055-2:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 157}, \"event_id\": \"case-1-0055-2:completed\", \"kind\": \"answer\", \"occurred\": 18.466727968117564, \"request_id\": \"case-1-0055-2\", \"schema\": 1, \"sequence\": 277, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0055-3:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 158}, \"event_id\": \"case-1-0055-3:completed\", \"kind\": \"answer\", \"occurred\": 18.466727968117564, \"request_id\": \"case-1-0055-3\", \"schema\": 1, \"sequence\": 278, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0056-0:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 160}, \"event_id\": \"case-1-0056-0:completed\", \"kind\": \"answer\", \"occurred\": 18.801619206511802, \"request_id\": \"case-1-0056-0\", \"schema\": 1, \"sequence\": 280, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0056-1:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 161}, \"event_id\": \"case-1-0056-1:completed\", \"kind\": \"answer\", \"occurred\": 18.801619206511802, \"request_id\": \"case-1-0056-1\", \"schema\": 1, \"sequence\": 281, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0056-2:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 162}, \"event_id\": \"case-1-0056-2:completed\", \"kind\": \"answer\", \"occurred\": 18.801619206511802, \"request_id\": \"case-1-0056-2\", \"schema\": 1, \"sequence\": 282, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0056-3:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 163}, \"event_id\": \"case-1-0056-3:completed\", \"kind\": \"answer\", \"occurred\": 18.801619206511802, \"request_id\": \"case-1-0056-3\", \"schema\": 1, \"sequence\": 283, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0057-0:completed": "{\"conversation\": \"beta-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 165}, \"event_id\": \"case-1-0057-0:completed\", \"kind\": \"answer\", \"occurred\": 19.13469177206971, \"request_id\": \"case-1-0057-0\", \"schema\": 1, \"sequence\": 285, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0057-1:completed": "{\"conversation\": \"beta-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 166}, \"event_id\": \"case-1-0057-1:completed\", \"kind\": \"answer\", \"occurred\": 19.13469177206971, \"request_id\": \"case-1-0057-1\", \"schema\": 1, \"sequence\": 286, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0057-2:completed": "{\"conversation\": \"beta-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 167}, \"event_id\": \"case-1-0057-2:completed\", \"kind\": \"answer\", \"occurred\": 19.13469177206971, \"request_id\": \"case-1-0057-2\", \"schema\": 1, \"sequence\": 287, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0057-3:completed": "{\"conversation\": \"beta-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 168}, \"event_id\": \"case-1-0057-3:completed\", \"kind\": \"answer\", \"occurred\": 19.13469177206971, \"request_id\": \"case-1-0057-3\", \"schema\": 1, \"sequence\": 288, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0058-0:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 170}, \"event_id\": \"case-1-0058-0:completed\", \"kind\": \"answer\", \"occurred\": 19.440216828854847, \"request_id\": \"case-1-0058-0\", \"schema\": 1, \"sequence\": 290, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0058-1:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 171}, \"event_id\": \"case-1-0058-1:completed\", \"kind\": \"answer\", \"occurred\": 19.440216828854847, \"request_id\": \"case-1-0058-1\", \"schema\": 1, \"sequence\": 291, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0058-2:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 172}, \"event_id\": \"case-1-0058-2:completed\", \"kind\": \"answer\", \"occurred\": 19.440216828854847, \"request_id\": \"case-1-0058-2\", \"schema\": 1, \"sequence\": 292, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0058-3:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 173}, \"event_id\": \"case-1-0058-3:completed\", \"kind\": \"answer\", \"occurred\": 19.440216828854847, \"request_id\": \"case-1-0058-3\", \"schema\": 1, \"sequence\": 293, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0059-0:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 175}, \"event_id\": \"case-1-0059-0:completed\", \"kind\": \"answer\", \"occurred\": 19.764057713902254, \"request_id\": \"case-1-0059-0\", \"schema\": 1, \"sequence\": 295, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0059-1:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 176}, \"event_id\": \"case-1-0059-1:completed\", \"kind\": \"answer\", \"occurred\": 19.764057713902254, \"request_id\": \"case-1-0059-1\", \"schema\": 1, \"sequence\": 296, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0059-2:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 177}, \"event_id\": \"case-1-0059-2:completed\", \"kind\": \"answer\", \"occurred\": 19.764057713902254, \"request_id\": \"case-1-0059-2\", \"schema\": 1, \"sequence\": 297, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}",
+        "case-1-0059-3:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 178}, \"event_id\": \"case-1-0059-3:completed\", \"kind\": \"answer\", \"occurred\": 19.764057713902254, \"request_id\": \"case-1-0059-3\", \"schema\": 1, \"sequence\": 298, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Caption: distributed services exchange messages.\"}"
+      },
+      "metrics": {
+        "alpha:0.000:5.000": "13",
+        "alpha:10.000:15.000": "48",
+        "alpha:15.000:20.000": "48",
+        "alpha:5.000:10.000": "10",
+        "beta:0.000:5.000": "2",
+        "beta:10.000:15.000": "12",
+        "beta:15.000:20.000": "12",
+        "beta:5.000:10.000": "2"
+      }
+    },
+    "stored_results": 150,
+    "usage_charges": 0
+  },
+  "mitigation_order": [],
+  "pending_requests": 0,
+  "simulated_seconds": 50.0,
+  "tenant_counts": {
+    "alpha": {
+      "completed": 122,
+      "offered": 146,
+      "overloaded": 24
+    },
+    "beta": {
+      "completed": 28,
+      "offered": 34,
+      "overloaded": 6
+    }
+  },
+  "title": "AI lecture captions",
+  "week06": {
+    "keys": {
+      "n0": 150,
+      "n1": 150,
+      "n2": 150
+    },
+    "leaders": {
+      "n0": "n0",
+      "n1": "n0",
+      "n2": "n0"
+    },
+    "operations": 300,
+    "rpc_count": 2760,
+    "shared_labels": {
+      "n0": {},
+      "n1": {},
+      "n2": {}
+    }
+  }
+}
