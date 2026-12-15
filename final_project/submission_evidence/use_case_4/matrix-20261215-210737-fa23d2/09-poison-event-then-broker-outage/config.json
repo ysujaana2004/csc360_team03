@@ -1,0 +1,102 @@
+{
+  "allowed_lateness": 40.0,
+  "attempt_timeout": 3.0,
+  "backoff": "exponential",
+  "breaker_cooldown": 2.0,
+  "breaker_threshold": 2,
+  "cancel_remote": false,
+  "case": {
+    "defaults": {
+      "leader_election": "BULLY",
+      "processing_guarantees": "AT_LEAST_ONCE",
+      "replication": "LOG_WITH_SNAPSHOT",
+      "request_routing": "CLIENT_AWARE",
+      "resume": "SNAPSHOT"
+    },
+    "number": 4,
+    "question": "How can interrupted work resume without any document disappearing or being counted twice?",
+    "service_seconds": 0.55,
+    "situation": "A librarian requests summaries of 60 documents and needs every summary saved and counted, or its saving problem explained.",
+    "slug": "document-analysis",
+    "suggested_faults": [
+      "consumer-loss",
+      "broker-outage",
+      "poison-event"
+    ],
+    "summary_fraction": 1.0,
+    "title": "AI document analysis"
+  },
+  "command": "/home/claude/work/course_repo/.venv-ai-lab/bin/python final_project/distributed_ai_lab.py matrix --use-case 4 --duration 80s --recover-at 25s --messaging-streaming STREAM --messaging-use events --event-use archive --event-use metrics --window-size 10s --window-advance 10s --time-basis event --outbox on --inbox on --dead-letter on --max-attempts 5 --allowed-lateness 40s --mitigation deadline --mitigation queue --mitigation retry --mitigation attempt-timeout --deadline 45s --attempt-timeout 3s --queue-limit 60 --backoff exponential --jitter on --problems consumer-loss broker-outage poison-event",
+  "compaction": false,
+  "consumers": 2,
+  "dead_letter": true,
+  "deadline": 45.0,
+  "duration": 80.0,
+  "event_key": "conversation",
+  "event_uses": [
+    "archive",
+    "metrics"
+  ],
+  "exploratory": false,
+  "faults": [
+    {
+      "at": 5.0,
+      "name": "poison-event"
+    },
+    {
+      "at": 10.0,
+      "name": "broker-outage"
+    }
+  ],
+  "idempotent_consumers": false,
+  "inbox": true,
+  "instructor_commit": "288d483034b9897e85aae54a9855254b2939a715",
+  "jitter": true,
+  "late_policy": "revise",
+  "max_attempts": 5,
+  "messaging": "STREAM",
+  "messaging_use": "events",
+  "min_in_sync": 2,
+  "mitigations": [
+    "deadline",
+    "queue",
+    "retry",
+    "attempt-timeout"
+  ],
+  "modes": {
+    "atomic_commit": "SINGLE_KEY_ONLY",
+    "conflicts": "APP_RECONCILE",
+    "leader_election": "BULLY",
+    "leader_replication": "",
+    "partitioning": "HASH_MOD",
+    "processing_guarantees": "AT_LEAST_ONCE",
+    "replication": "LOG_WITH_SNAPSHOT",
+    "request_routing": "CLIENT_AWARE",
+    "resume": "SNAPSHOT",
+    "session_models": "NO_SESSION",
+    "write_completion": "ACK_QUORUM"
+  },
+  "outbox": true,
+  "partitions": 3,
+  "pending_limit": 200,
+  "producer_acks": "all",
+  "queue_limit": 60,
+  "rate": 3.0,
+  "rate_limit": 5.0,
+  "rate_policy": "token-bucket",
+  "recover_at": 25.0,
+  "replay": false,
+  "repository_commit": "288d483034b9897e85aae54a9855254b2939a715",
+  "requests": 60,
+  "retention": 120.0,
+  "retry_policy": "transient",
+  "runner_capacity": 2,
+  "runners": 2,
+  "seed": 7,
+  "state_location": "local",
+  "state_recovery": "changelog",
+  "time_basis": "event",
+  "window_advance": 10.0,
+  "window_size": 10.0,
+  "workers": 4
+}

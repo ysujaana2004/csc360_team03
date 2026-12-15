@@ -1,0 +1,245 @@
+{
+  "active_ai_worker_calls_at_stop": 0,
+  "case": 4,
+  "counts": {
+    "accepted_submissions": 60,
+    "ai_worker_completions": 60,
+    "ai_worker_starts": 60,
+    "completed": 60,
+    "offered": 60,
+    "owner_n0": 23,
+    "owner_n1": 14,
+    "owner_n2": 23,
+    "peak_ai_worker_active": 2,
+    "submitted": 60,
+    "transport_attempts": 60
+  },
+  "exploratory": false,
+  "fault_order": [
+    "consumer-loss"
+  ],
+  "latency": {
+    "note": "Caller outcomes, including failures; pending work is reported separately.",
+    "p50": 0.532168,
+    "p95": 0.650701,
+    "samples": 60,
+    "unit": "simulated seconds"
+  },
+  "messaging": {
+    "counters": {
+      "archive_updates": 60,
+      "deliveries": 180,
+      "late_window_updates_dropped": 7,
+      "peak_outbox": 0,
+      "peak_retained": 60,
+      "processed": 120,
+      "published": 60,
+      "records_removed": 0,
+      "state_restorations": 1,
+      "window_revisions": 16
+    },
+    "cursors": [
+      {
+        "partition": 0,
+        "position": 60,
+        "reader": "archive"
+      },
+      {
+        "partition": 1,
+        "position": 57,
+        "reader": "archive"
+      },
+      {
+        "partition": 2,
+        "position": 59,
+        "reader": "archive"
+      },
+      {
+        "partition": 0,
+        "position": 60,
+        "reader": "execution"
+      },
+      {
+        "partition": 1,
+        "position": 57,
+        "reader": "execution"
+      },
+      {
+        "partition": 2,
+        "position": 59,
+        "reader": "execution"
+      },
+      {
+        "partition": 0,
+        "position": 60,
+        "reader": "metrics"
+      },
+      {
+        "partition": 1,
+        "position": 57,
+        "reader": "metrics"
+      },
+      {
+        "partition": 2,
+        "position": 59,
+        "reader": "metrics"
+      }
+    ],
+    "duplicate_usage_charges": 0,
+    "outbox_pending": 0,
+    "reader_lag": [
+      {
+        "partition": 0,
+        "pending_records": 0,
+        "reader": "archive"
+      },
+      {
+        "partition": 1,
+        "pending_records": 0,
+        "reader": "archive"
+      },
+      {
+        "partition": 2,
+        "pending_records": 0,
+        "reader": "archive"
+      },
+      {
+        "partition": 0,
+        "pending_records": 0,
+        "reader": "metrics"
+      },
+      {
+        "partition": 1,
+        "pending_records": 0,
+        "reader": "metrics"
+      },
+      {
+        "partition": 2,
+        "pending_records": 0,
+        "reader": "metrics"
+      },
+      {
+        "partition": 0,
+        "pending_records": 0,
+        "reader": "execution"
+      },
+      {
+        "partition": 1,
+        "pending_records": 0,
+        "reader": "execution"
+      },
+      {
+        "partition": 2,
+        "pending_records": 0,
+        "reader": "execution"
+      }
+    ],
+    "retained_events": 60,
+    "state": {
+      "archive": {
+        "case-4-0000-0:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 0}, \"event_id\": \"case-4-0000-0:completed\", \"kind\": \"answer\", \"occurred\": 0.5832055840687679, \"request_id\": \"case-4-0000-0\", \"schema\": 1, \"sequence\": 0, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0001-0:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 1}, \"event_id\": \"case-4-0001-0:completed\", \"kind\": \"answer\", \"occurred\": 0.8537848950541023, \"request_id\": \"case-4-0001-0\", \"schema\": 1, \"sequence\": 3, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0002-0:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 2}, \"event_id\": \"case-4-0002-0:completed\", \"kind\": \"answer\", \"occurred\": 1.1149157115239035, \"request_id\": \"case-4-0002-0\", \"schema\": 1, \"sequence\": 6, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0003-0:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 3}, \"event_id\": \"case-4-0003-0:completed\", \"kind\": \"answer\", \"occurred\": 1.4599568629356503, \"request_id\": \"case-4-0003-0\", \"schema\": 1, \"sequence\": 9, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0004-0:completed": "{\"conversation\": \"beta-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 4}, \"event_id\": \"case-4-0004-0:completed\", \"kind\": \"answer\", \"occurred\": 1.8005697647862553, \"request_id\": \"case-4-0004-0\", \"schema\": 1, \"sequence\": 12, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0005-0:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 5}, \"event_id\": \"case-4-0005-0:completed\", \"kind\": \"answer\", \"occurred\": 2.315162634007208, \"request_id\": \"case-4-0005-0\", \"schema\": 1, \"sequence\": 15, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0006-0:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 6}, \"event_id\": \"case-4-0006-0:completed\", \"kind\": \"answer\", \"occurred\": 2.6547761232304423, \"request_id\": \"case-4-0006-0\", \"schema\": 1, \"sequence\": 18, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0007-0:completed": "{\"conversation\": \"beta-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 7}, \"event_id\": \"case-4-0007-0:completed\", \"kind\": \"answer\", \"occurred\": 2.837047376326302, \"request_id\": \"case-4-0007-0\", \"schema\": 1, \"sequence\": 21, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0008-0:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 8}, \"event_id\": \"case-4-0008-0:completed\", \"kind\": \"answer\", \"occurred\": 3.174532667969092, \"request_id\": \"case-4-0008-0\", \"schema\": 1, \"sequence\": 24, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0009-0:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 9}, \"event_id\": \"case-4-0009-0:completed\", \"kind\": \"answer\", \"occurred\": 3.5679520360057424, \"request_id\": \"case-4-0009-0\", \"schema\": 1, \"sequence\": 27, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0010-0:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 10}, \"event_id\": \"case-4-0010-0:completed\", \"kind\": \"answer\", \"occurred\": 3.8938371157894363, \"request_id\": \"case-4-0010-0\", \"schema\": 1, \"sequence\": 30, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0011-0:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 11}, \"event_id\": \"case-4-0011-0:completed\", \"kind\": \"answer\", \"occurred\": 4.151977583486919, \"request_id\": \"case-4-0011-0\", \"schema\": 1, \"sequence\": 33, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0012-0:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 12}, \"event_id\": \"case-4-0012-0:completed\", \"kind\": \"answer\", \"occurred\": 4.509112377482894, \"request_id\": \"case-4-0012-0\", \"schema\": 1, \"sequence\": 36, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0013-0:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 13}, \"event_id\": \"case-4-0013-0:completed\", \"kind\": \"answer\", \"occurred\": 4.839282072643343, \"request_id\": \"case-4-0013-0\", \"schema\": 1, \"sequence\": 39, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0014-0:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 14}, \"event_id\": \"case-4-0014-0:completed\", \"kind\": \"answer\", \"occurred\": 5.160367899025541, \"request_id\": \"case-4-0014-0\", \"schema\": 1, \"sequence\": 42, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0015-0:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 15}, \"event_id\": \"case-4-0015-0:completed\", \"kind\": \"answer\", \"occurred\": 5.632530249026154, \"request_id\": \"case-4-0015-0\", \"schema\": 1, \"sequence\": 45, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0016-0:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 16}, \"event_id\": \"case-4-0016-0:completed\", \"kind\": \"answer\", \"occurred\": 5.988971799781702, \"request_id\": \"case-4-0016-0\", \"schema\": 1, \"sequence\": 48, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0017-0:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 17}, \"event_id\": \"case-4-0017-0:completed\", \"kind\": \"answer\", \"occurred\": 6.273237671171022, \"request_id\": \"case-4-0017-0\", \"schema\": 1, \"sequence\": 51, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0018-0:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 18}, \"event_id\": \"case-4-0018-0:completed\", \"kind\": \"answer\", \"occurred\": 6.448625596550436, \"request_id\": \"case-4-0018-0\", \"schema\": 1, \"sequence\": 54, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0019-0:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 19}, \"event_id\": \"case-4-0019-0:completed\", \"kind\": \"answer\", \"occurred\": 6.899399040194358, \"request_id\": \"case-4-0019-0\", \"schema\": 1, \"sequence\": 57, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0020-0:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 20}, \"event_id\": \"case-4-0020-0:completed\", \"kind\": \"answer\", \"occurred\": 7.259631647246872, \"request_id\": \"case-4-0020-0\", \"schema\": 1, \"sequence\": 60, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0021-0:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 21}, \"event_id\": \"case-4-0021-0:completed\", \"kind\": \"answer\", \"occurred\": 7.540365172886311, \"request_id\": \"case-4-0021-0\", \"schema\": 1, \"sequence\": 63, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0022-0:completed": "{\"conversation\": \"beta-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 22}, \"event_id\": \"case-4-0022-0:completed\", \"kind\": \"answer\", \"occurred\": 7.877634967565655, \"request_id\": \"case-4-0022-0\", \"schema\": 1, \"sequence\": 66, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0023-0:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 23}, \"event_id\": \"case-4-0023-0:completed\", \"kind\": \"answer\", \"occurred\": 8.26099491135364, \"request_id\": \"case-4-0023-0\", \"schema\": 1, \"sequence\": 69, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0024-0:completed": "{\"conversation\": \"beta-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 24}, \"event_id\": \"case-4-0024-0:completed\", \"kind\": \"answer\", \"occurred\": 8.620823453054138, \"request_id\": \"case-4-0024-0\", \"schema\": 1, \"sequence\": 72, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0025-0:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 25}, \"event_id\": \"case-4-0025-0:completed\", \"kind\": \"answer\", \"occurred\": 8.920436930827856, \"request_id\": \"case-4-0025-0\", \"schema\": 1, \"sequence\": 75, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0026-0:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 26}, \"event_id\": \"case-4-0026-0:completed\", \"kind\": \"answer\", \"occurred\": 9.143637310026106, \"request_id\": \"case-4-0026-0\", \"schema\": 1, \"sequence\": 78, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0027-0:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 27}, \"event_id\": \"case-4-0027-0:completed\", \"kind\": \"answer\", \"occurred\": 9.609011257463955, \"request_id\": \"case-4-0027-0\", \"schema\": 1, \"sequence\": 81, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0028-0:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 28}, \"event_id\": \"case-4-0028-0:completed\", \"kind\": \"answer\", \"occurred\": 9.859342268022644, \"request_id\": \"case-4-0028-0\", \"schema\": 1, \"sequence\": 84, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0029-0:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 29}, \"event_id\": \"case-4-0029-0:completed\", \"kind\": \"answer\", \"occurred\": 10.20548789487552, \"request_id\": \"case-4-0029-0\", \"schema\": 1, \"sequence\": 87, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0030-0:completed": "{\"conversation\": \"beta-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 30}, \"event_id\": \"case-4-0030-0:completed\", \"kind\": \"answer\", \"occurred\": 10.620241564323862, \"request_id\": \"case-4-0030-0\", \"schema\": 1, \"sequence\": 90, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0031-0:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 31}, \"event_id\": \"case-4-0031-0:completed\", \"kind\": \"answer\", \"occurred\": 10.864698567119907, \"request_id\": \"case-4-0031-0\", \"schema\": 1, \"sequence\": 93, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0032-0:completed": "{\"conversation\": \"beta-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 32}, \"event_id\": \"case-4-0032-0:completed\", \"kind\": \"answer\", \"occurred\": 11.317367531538745, \"request_id\": \"case-4-0032-0\", \"schema\": 1, \"sequence\": 96, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0033-0:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 33}, \"event_id\": \"case-4-0033-0:completed\", \"kind\": \"answer\", \"occurred\": 11.491030510700298, \"request_id\": \"case-4-0033-0\", \"schema\": 1, \"sequence\": 99, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0034-0:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 34}, \"event_id\": \"case-4-0034-0:completed\", \"kind\": \"answer\", \"occurred\": 11.90294050415443, \"request_id\": \"case-4-0034-0\", \"schema\": 1, \"sequence\": 102, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0035-0:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 35}, \"event_id\": \"case-4-0035-0:completed\", \"kind\": \"answer\", \"occurred\": 12.198834896914239, \"request_id\": \"case-4-0035-0\", \"schema\": 1, \"sequence\": 105, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0036-0:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 36}, \"event_id\": \"case-4-0036-0:completed\", \"kind\": \"answer\", \"occurred\": 12.649681543615522, \"request_id\": \"case-4-0036-0\", \"schema\": 1, \"sequence\": 108, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0037-0:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 37}, \"event_id\": \"case-4-0037-0:completed\", \"kind\": \"answer\", \"occurred\": 12.909203738203342, \"request_id\": \"case-4-0037-0\", \"schema\": 1, \"sequence\": 111, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0038-0:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 38}, \"event_id\": \"case-4-0038-0:completed\", \"kind\": \"answer\", \"occurred\": 13.304563928879416, \"request_id\": \"case-4-0038-0\", \"schema\": 1, \"sequence\": 114, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0039-0:completed": "{\"conversation\": \"beta-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 39}, \"event_id\": \"case-4-0039-0:completed\", \"kind\": \"answer\", \"occurred\": 13.615532086663244, \"request_id\": \"case-4-0039-0\", \"schema\": 1, \"sequence\": 117, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0040-0:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 40}, \"event_id\": \"case-4-0040-0:completed\", \"kind\": \"answer\", \"occurred\": 13.796111493949605, \"request_id\": \"case-4-0040-0\", \"schema\": 1, \"sequence\": 120, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0041-0:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 41}, \"event_id\": \"case-4-0041-0:completed\", \"kind\": \"answer\", \"occurred\": 14.121483142152131, \"request_id\": \"case-4-0041-0\", \"schema\": 1, \"sequence\": 123, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0042-0:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 42}, \"event_id\": \"case-4-0042-0:completed\", \"kind\": \"answer\", \"occurred\": 14.514811803491115, \"request_id\": \"case-4-0042-0\", \"schema\": 1, \"sequence\": 126, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0043-0:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 43}, \"event_id\": \"case-4-0043-0:completed\", \"kind\": \"answer\", \"occurred\": 14.806611618434808, \"request_id\": \"case-4-0043-0\", \"schema\": 1, \"sequence\": 129, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0044-0:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 44}, \"event_id\": \"case-4-0044-0:completed\", \"kind\": \"answer\", \"occurred\": 15.112276861733218, \"request_id\": \"case-4-0044-0\", \"schema\": 1, \"sequence\": 132, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0045-0:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 45}, \"event_id\": \"case-4-0045-0:completed\", \"kind\": \"answer\", \"occurred\": 15.472681106772797, \"request_id\": \"case-4-0045-0\", \"schema\": 1, \"sequence\": 135, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0046-0:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 46}, \"event_id\": \"case-4-0046-0:completed\", \"kind\": \"answer\", \"occurred\": 15.853449290029555, \"request_id\": \"case-4-0046-0\", \"schema\": 1, \"sequence\": 138, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0047-0:completed": "{\"conversation\": \"beta-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 47}, \"event_id\": \"case-4-0047-0:completed\", \"kind\": \"answer\", \"occurred\": 16.325149265441702, \"request_id\": \"case-4-0047-0\", \"schema\": 1, \"sequence\": 141, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0048-0:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 48}, \"event_id\": \"case-4-0048-0:completed\", \"kind\": \"answer\", \"occurred\": 16.458894625542356, \"request_id\": \"case-4-0048-0\", \"schema\": 1, \"sequence\": 144, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0049-0:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 49}, \"event_id\": \"case-4-0049-0:completed\", \"kind\": \"answer\", \"occurred\": 16.83157984951111, \"request_id\": \"case-4-0049-0\", \"schema\": 1, \"sequence\": 147, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0050-0:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 50}, \"event_id\": \"case-4-0050-0:completed\", \"kind\": \"answer\", \"occurred\": 17.111747725296624, \"request_id\": \"case-4-0050-0\", \"schema\": 1, \"sequence\": 150, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0051-0:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 51}, \"event_id\": \"case-4-0051-0:completed\", \"kind\": \"answer\", \"occurred\": 17.4722525585578, \"request_id\": \"case-4-0051-0\", \"schema\": 1, \"sequence\": 153, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0052-0:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 52}, \"event_id\": \"case-4-0052-0:completed\", \"kind\": \"answer\", \"occurred\": 17.88951741033976, \"request_id\": \"case-4-0052-0\", \"schema\": 1, \"sequence\": 156, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0053-0:completed": "{\"conversation\": \"beta-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 53}, \"event_id\": \"case-4-0053-0:completed\", \"kind\": \"answer\", \"occurred\": 18.259829959566385, \"request_id\": \"case-4-0053-0\", \"schema\": 1, \"sequence\": 159, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0054-0:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 54}, \"event_id\": \"case-4-0054-0:completed\", \"kind\": \"answer\", \"occurred\": 18.476749247597553, \"request_id\": \"case-4-0054-0\", \"schema\": 1, \"sequence\": 162, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0055-0:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 55}, \"event_id\": \"case-4-0055-0:completed\", \"kind\": \"answer\", \"occurred\": 18.944725409427733, \"request_id\": \"case-4-0055-0\", \"schema\": 1, \"sequence\": 165, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0056-0:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 56}, \"event_id\": \"case-4-0056-0:completed\", \"kind\": \"answer\", \"occurred\": 19.28519914095686, \"request_id\": \"case-4-0056-0\", \"schema\": 1, \"sequence\": 168, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0057-0:completed": "{\"conversation\": \"beta-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 57}, \"event_id\": \"case-4-0057-0:completed\", \"kind\": \"answer\", \"occurred\": 19.61733728865285, \"request_id\": \"case-4-0057-0\", \"schema\": 1, \"sequence\": 171, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0058-0:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 58}, \"event_id\": \"case-4-0058-0:completed\", \"kind\": \"answer\", \"occurred\": 19.82321602114028, \"request_id\": \"case-4-0058-0\", \"schema\": 1, \"sequence\": 174, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}",
+        "case-4-0059-0:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 59}, \"event_id\": \"case-4-0059-0:completed\", \"kind\": \"answer\", \"occurred\": 20.113042299829768, \"request_id\": \"case-4-0059-0\", \"schema\": 1, \"sequence\": 177, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Summary: ownership, replication, and recovery require explicit policies.\"}"
+      },
+      "metrics": {
+        "alpha:0.000:10.000": "19",
+        "alpha:10.000:20.000": "24",
+        "alpha:20.000:30.000": "1",
+        "beta:0.000:10.000": "3",
+        "beta:10.000:20.000": "6"
+      }
+    },
+    "stored_results": 60,
+    "usage_charges": 0
+  },
+  "mitigation_order": [],
+  "pending_requests": 0,
+  "simulated_seconds": 80.0,
+  "tenant_counts": {
+    "alpha": {
+      "completed": 50,
+      "offered": 50
+    },
+    "beta": {
+      "completed": 10,
+      "offered": 10
+    }
+  },
+  "title": "AI document analysis",
+  "week06": {
+    "keys": {
+      "n0": 60,
+      "n1": 60,
+      "n2": 60
+    },
+    "leaders": {
+      "n0": "n2",
+      "n1": "n2",
+      "n2": "n2"
+    },
+    "operations": 120,
+    "rpc_count": 586,
+    "shared_labels": {
+      "n0": {},
+      "n1": {},
+      "n2": {}
+    }
+  }
+}
