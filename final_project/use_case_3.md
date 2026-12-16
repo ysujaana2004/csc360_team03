@@ -220,7 +220,7 @@ The lab also has limits. Everything runs in one process with fixed labels, so it
 
 My part of the group project was use case 3. The evidence is 71 runs made on my computer at the commit listed above: 2 baselines, the two 16-run matrices, 10 storage runs, 5 messaging runs, 4 request-path runs, 2 surge runs, 4 changed-order runs, 4 chain runs, 4 recovery runs, and 4 follow-up probes. All of it is saved under [`submission_evidence/use_case_3/`](submission_evidence/use_case_3/).
 
-Each run was checked for three things: good requests within 15 s (`observations.jsonl`), both labels on all 12 copies (`summary.json`), and one archive record per completed request (`state.sqlite3`). The checks are in [`use_case_3_check.py`](use_case_3_check.py), and running `python final_project/use_case_3_check.py final_project/submission_evidence/use_case_3` prints a PASS or FAIL table for every run. The biggest thing I found was that the starting conflict setting lost `wetland`. After that, slow document jobs caused every failure in the unprotected matrix, and my final settings passed all 16 schedules.
+Each run was checked for three things: good requests within 15 s (`observations.jsonl`), both labels on all 12 copies (`summary.json`), and one archive record per completed request (`state.sqlite3`). The biggest thing I found was that the starting conflict setting lost `wetland`. After that, slow document jobs caused every failure in the unprotected matrix, and my final settings passed all 16 schedules.
 
 Sources: the project `README.md`, `use_cases/use_case_3.md`, `LAB_REFERENCE.md`, `TERMINOLOGY.md` and `REAL_AI_SERVICES.md`, the resilience study guide, the Week 7 messaging and streaming outline, and the Week 6 replication and conflict resolution material.
 
