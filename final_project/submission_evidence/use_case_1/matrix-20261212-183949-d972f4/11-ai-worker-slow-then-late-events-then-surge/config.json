@@ -1,0 +1,106 @@
+{
+  "allowed_lateness": 5.0,
+  "attempt_timeout": 0.2,
+  "backoff": "exponential",
+  "breaker_cooldown": 2.0,
+  "breaker_threshold": 2,
+  "cancel_remote": false,
+  "case": {
+    "defaults": {
+      "processing_guarantees": "AT_MOST_ONCE",
+      "session_models": "NO_SESSION",
+      "write_completion": "ACK_ONE"
+    },
+    "number": 1,
+    "question": "How can captions stay timely while the saved record and activity counts catch up?",
+    "service_seconds": 0.12,
+    "situation": "A lecture application needs timely captions during class and a saved record to review afterward.",
+    "slug": "live-captions",
+    "suggested_faults": [
+      "ai-worker-slow",
+      "surge",
+      "late-events"
+    ],
+    "summary_fraction": 0.0,
+    "title": "AI lecture captions"
+  },
+  "command": "'C:\\Users\\Polai\\OneDrive\\Desktop\\Projects\\csc360_team03\\csc36000_fall2026\\.venv-ai-lab\\Scripts\\python.exe' final_project/distributed_ai_lab.py matrix --use-case 1 --problems ai-worker-slow surge late-events --requests 60 --duration 50s --workers 8 --queue-limit 60 --messaging-streaming STREAM --messaging-use events --event-use archive --event-use metrics --window-size 5 --window-advance 5 --time-basis event --late-policy revise --mitigation deadline --deadline 0.35s --mitigation rate-limit --rate-limit 20 --mitigation queue --mitigation retry --max-attempts 3 --mitigation circuit-breaker --mitigation attempt-timeout --attempt-timeout 0.2s",
+  "compaction": false,
+  "consumers": 2,
+  "dead_letter": false,
+  "deadline": 0.35,
+  "duration": 50.0,
+  "event_key": "conversation",
+  "event_uses": [
+    "archive",
+    "metrics"
+  ],
+  "exploratory": false,
+  "faults": [
+    {
+      "at": 5.0,
+      "name": "ai-worker-slow"
+    },
+    {
+      "at": 10.0,
+      "name": "late-events"
+    },
+    {
+      "at": 15.0,
+      "name": "surge"
+    }
+  ],
+  "idempotent_consumers": false,
+  "inbox": false,
+  "instructor_commit": "288d483034b9897e85aae54a9855254b2939a715",
+  "jitter": false,
+  "late_policy": "revise",
+  "max_attempts": 3,
+  "messaging": "STREAM",
+  "messaging_use": "events",
+  "min_in_sync": 2,
+  "mitigations": [
+    "deadline",
+    "rate-limit",
+    "queue",
+    "retry",
+    "circuit-breaker",
+    "attempt-timeout"
+  ],
+  "modes": {
+    "atomic_commit": "SINGLE_KEY_ONLY",
+    "conflicts": "APP_RECONCILE",
+    "leader_election": "RAFT_STYLE",
+    "leader_replication": "",
+    "partitioning": "HASH_MOD",
+    "processing_guarantees": "AT_MOST_ONCE",
+    "replication": "STATE",
+    "request_routing": "FORWARD",
+    "resume": "LOG",
+    "session_models": "NO_SESSION",
+    "write_completion": "ACK_ONE"
+  },
+  "outbox": false,
+  "partitions": 3,
+  "pending_limit": 200,
+  "producer_acks": "all",
+  "queue_limit": 60,
+  "rate": 3.0,
+  "rate_limit": 20.0,
+  "rate_policy": "token-bucket",
+  "recover_at": 25.0,
+  "replay": false,
+  "repository_commit": "288d483034b9897e85aae54a9855254b2939a715",
+  "requests": 60,
+  "retention": 120.0,
+  "retry_policy": "transient",
+  "runner_capacity": 2,
+  "runners": 2,
+  "seed": 7,
+  "state_location": "local",
+  "state_recovery": "changelog",
+  "time_basis": "event",
+  "window_advance": 5.0,
+  "window_size": 5.0,
+  "workers": 8
+}
