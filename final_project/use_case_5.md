@@ -3,7 +3,7 @@
 - Student name: Sujana Yeasmin
 - Group: 3
 - Repository checkout commit: `288d483034b9897e85aae54a9855254b2939a715`
-- Final exam choice: [fill in: individual presentation or 100-question multiple-choice quiz]
+- Final exam choice: 100-question multiple-choice quiz
 
 All times in this report are simulated seconds from the lab, not real measurements.
 
