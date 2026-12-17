@@ -1,0 +1,283 @@
+{
+  "active_ai_worker_calls_at_stop": 0,
+  "case": 2,
+  "counts": {
+    "accepted_submissions": 90,
+    "ai_worker_completions": 90,
+    "ai_worker_starts": 90,
+    "completed": 85,
+    "entered_attempt-timeout": 90,
+    "entered_deadline": 90,
+    "entered_idempotency": 90,
+    "entered_retry": 90,
+    "expired_jobs_discarded": 60,
+    "late_ai_worker_completions": 4,
+    "offered": 150,
+    "owner_n0": 67,
+    "owner_n1": 7,
+    "owner_n2": 12,
+    "peak_ai_worker_active": 2,
+    "submitted": 150,
+    "timed-out": 65,
+    "transport_attempts": 90
+  },
+  "exploratory": false,
+  "fault_order": [
+    "surge"
+  ],
+  "latency": {
+    "note": "Caller outcomes, including failures; pending work is reported separately.",
+    "p50": 0.656056,
+    "p95": 6.0,
+    "samples": 150,
+    "unit": "simulated seconds"
+  },
+  "messaging": {
+    "counters": {
+      "archive_updates": 86,
+      "deliveries": 450,
+      "handled_execution": 150,
+      "peak_outbox": 0,
+      "peak_retained": 53,
+      "processed": 172,
+      "published": 150
+    },
+    "cursors": [
+      {
+        "partition": 0,
+        "position": 148,
+        "reader": "archive"
+      },
+      {
+        "partition": 1,
+        "position": 147,
+        "reader": "archive"
+      },
+      {
+        "partition": 2,
+        "position": 150,
+        "reader": "archive"
+      },
+      {
+        "partition": 0,
+        "position": 148,
+        "reader": "execution"
+      },
+      {
+        "partition": 1,
+        "position": 147,
+        "reader": "execution"
+      },
+      {
+        "partition": 2,
+        "position": 150,
+        "reader": "execution"
+      },
+      {
+        "partition": 0,
+        "position": 148,
+        "reader": "memory"
+      },
+      {
+        "partition": 1,
+        "position": 147,
+        "reader": "memory"
+      },
+      {
+        "partition": 2,
+        "position": 150,
+        "reader": "memory"
+      }
+    ],
+    "duplicate_usage_charges": 0,
+    "outbox_pending": 0,
+    "reader_lag": [
+      {
+        "partition": 0,
+        "pending_records": 0,
+        "reader": "memory"
+      },
+      {
+        "partition": 1,
+        "pending_records": 0,
+        "reader": "memory"
+      },
+      {
+        "partition": 2,
+        "pending_records": 0,
+        "reader": "memory"
+      },
+      {
+        "partition": 0,
+        "pending_records": 0,
+        "reader": "archive"
+      },
+      {
+        "partition": 1,
+        "pending_records": 0,
+        "reader": "archive"
+      },
+      {
+        "partition": 2,
+        "pending_records": 0,
+        "reader": "archive"
+      },
+      {
+        "partition": 0,
+        "pending_records": 0,
+        "reader": "execution"
+      },
+      {
+        "partition": 1,
+        "pending_records": 0,
+        "reader": "execution"
+      },
+      {
+        "partition": 2,
+        "pending_records": 0,
+        "reader": "execution"
+      }
+    ],
+    "retained_events": 0,
+    "state": {
+      "archive": {
+        "case-2-0000-0:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 0}, \"event_id\": \"case-2-0000-0:completed\", \"kind\": \"answer\", \"occurred\": 0.41690466098046364, \"request_id\": \"case-2-0000-0\", \"schema\": 1, \"sequence\": 0, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0001-0:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 1}, \"event_id\": \"case-2-0001-0:completed\", \"kind\": \"answer\", \"occurred\": 0.6849571586942096, \"request_id\": \"case-2-0001-0\", \"schema\": 1, \"sequence\": 3, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0002-0:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 2}, \"event_id\": \"case-2-0002-0:completed\", \"kind\": \"answer\", \"occurred\": 1.0481995137455022, \"request_id\": \"case-2-0002-0\", \"schema\": 1, \"sequence\": 6, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0003-0:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 3}, \"event_id\": \"case-2-0003-0:completed\", \"kind\": \"answer\", \"occurred\": 1.3541598574945128, \"request_id\": \"case-2-0003-0\", \"schema\": 1, \"sequence\": 9, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0004-0:completed": "{\"conversation\": \"beta-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 4}, \"event_id\": \"case-2-0004-0:completed\", \"kind\": \"answer\", \"occurred\": 1.6578658196487606, \"request_id\": \"case-2-0004-0\", \"schema\": 1, \"sequence\": 12, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0005-0:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 5}, \"event_id\": \"case-2-0005-0:completed\", \"kind\": \"answer\", \"occurred\": 2.050143401555185, \"request_id\": \"case-2-0005-0\", \"schema\": 1, \"sequence\": 15, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0006-0:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 6}, \"event_id\": \"case-2-0006-0:completed\", \"kind\": \"answer\", \"occurred\": 2.4533405718264074, \"request_id\": \"case-2-0006-0\", \"schema\": 1, \"sequence\": 18, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0007-0:completed": "{\"conversation\": \"beta-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 7}, \"event_id\": \"case-2-0007-0:completed\", \"kind\": \"answer\", \"occurred\": 2.776436240069149, \"request_id\": \"case-2-0007-0\", \"schema\": 1, \"sequence\": 21, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0008-0:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 8}, \"event_id\": \"case-2-0008-0:completed\", \"kind\": \"answer\", \"occurred\": 2.9785499642994178, \"request_id\": \"case-2-0008-0\", \"schema\": 1, \"sequence\": 24, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0009-0:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 9}, \"event_id\": \"case-2-0009-0:completed\", \"kind\": \"answer\", \"occurred\": 3.3091392183301975, \"request_id\": \"case-2-0009-0\", \"schema\": 1, \"sequence\": 27, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0010-0:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 10}, \"event_id\": \"case-2-0010-0:completed\", \"kind\": \"answer\", \"occurred\": 3.705347380159472, \"request_id\": \"case-2-0010-0\", \"schema\": 1, \"sequence\": 30, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0011-0:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 11}, \"event_id\": \"case-2-0011-0:completed\", \"kind\": \"answer\", \"occurred\": 4.067067375835767, \"request_id\": \"case-2-0011-0\", \"schema\": 1, \"sequence\": 33, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0012-0:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 12}, \"event_id\": \"case-2-0012-0:completed\", \"kind\": \"answer\", \"occurred\": 4.279184483082202, \"request_id\": \"case-2-0012-0\", \"schema\": 1, \"sequence\": 36, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0013-0:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 13}, \"event_id\": \"case-2-0013-0:completed\", \"kind\": \"answer\", \"occurred\": 4.6775739036487325, \"request_id\": \"case-2-0013-0\", \"schema\": 1, \"sequence\": 39, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0014-0:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 14}, \"event_id\": \"case-2-0014-0:completed\", \"kind\": \"answer\", \"occurred\": 4.97133880920088, \"request_id\": \"case-2-0014-0\", \"schema\": 1, \"sequence\": 42, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0015-0:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 15}, \"event_id\": \"case-2-0015-0:completed\", \"kind\": \"answer\", \"occurred\": 5.442015399504221, \"request_id\": \"case-2-0015-0\", \"schema\": 1, \"sequence\": 45, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0015-1:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 16}, \"event_id\": \"case-2-0015-1:completed\", \"kind\": \"answer\", \"occurred\": 6.642015399504217, \"request_id\": \"case-2-0015-1\", \"schema\": 1, \"sequence\": 46, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0015-2:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 17}, \"event_id\": \"case-2-0015-2:completed\", \"kind\": \"answer\", \"occurred\": 10.642015399504203, \"request_id\": \"case-2-0015-2\", \"schema\": 1, \"sequence\": 47, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0016-0:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 18}, \"event_id\": \"case-2-0016-0:completed\", \"kind\": \"answer\", \"occurred\": 5.753779582919165, \"request_id\": \"case-2-0016-0\", \"schema\": 1, \"sequence\": 48, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0016-1:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 19}, \"event_id\": \"case-2-0016-1:completed\", \"kind\": \"answer\", \"occurred\": 5.853779582919165, \"request_id\": \"case-2-0016-1\", \"schema\": 1, \"sequence\": 49, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0017-1:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 22}, \"event_id\": \"case-2-0017-1:completed\", \"kind\": \"answer\", \"occurred\": 6.128799784111303, \"request_id\": \"case-2-0017-1\", \"schema\": 1, \"sequence\": 52, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0017-2:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 23}, \"event_id\": \"case-2-0017-2:completed\", \"kind\": \"answer\", \"occurred\": 6.2287997841113025, \"request_id\": \"case-2-0017-2\", \"schema\": 1, \"sequence\": 53, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0018-2:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 26}, \"event_id\": \"case-2-0018-2:completed\", \"kind\": \"answer\", \"occurred\": 6.448391212789307, \"request_id\": \"case-2-0018-2\", \"schema\": 1, \"sequence\": 56, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0019-0:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 27}, \"event_id\": \"case-2-0019-0:completed\", \"kind\": \"answer\", \"occurred\": 7.008178905311059, \"request_id\": \"case-2-0019-0\", \"schema\": 1, \"sequence\": 57, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0020-0:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 30}, \"event_id\": \"case-2-0020-0:completed\", \"kind\": \"answer\", \"occurred\": 7.021873081022641, \"request_id\": \"case-2-0020-0\", \"schema\": 1, \"sequence\": 60, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0020-1:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 31}, \"event_id\": \"case-2-0020-1:completed\", \"kind\": \"answer\", \"occurred\": 7.42187308102264, \"request_id\": \"case-2-0020-1\", \"schema\": 1, \"sequence\": 61, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0021-1:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 34}, \"event_id\": \"case-2-0021-1:completed\", \"kind\": \"answer\", \"occurred\": 7.3950949971057485, \"request_id\": \"case-2-0021-1\", \"schema\": 1, \"sequence\": 64, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0021-2:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 35}, \"event_id\": \"case-2-0021-2:completed\", \"kind\": \"answer\", \"occurred\": 7.795094997105747, \"request_id\": \"case-2-0021-2\", \"schema\": 1, \"sequence\": 65, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0022-2:completed": "{\"conversation\": \"beta-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 38}, \"event_id\": \"case-2-0022-2:completed\", \"kind\": \"answer\", \"occurred\": 7.797099013790989, \"request_id\": \"case-2-0022-2\", \"schema\": 1, \"sequence\": 68, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0023-0:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 39}, \"event_id\": \"case-2-0023-0:completed\", \"kind\": \"answer\", \"occurred\": 8.222567106386084, \"request_id\": \"case-2-0023-0\", \"schema\": 1, \"sequence\": 69, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0024-0:completed": "{\"conversation\": \"beta-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 42}, \"event_id\": \"case-2-0024-0:completed\", \"kind\": \"answer\", \"occurred\": 8.436055576100275, \"request_id\": \"case-2-0024-0\", \"schema\": 1, \"sequence\": 72, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0024-1:completed": "{\"conversation\": \"beta-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 43}, \"event_id\": \"case-2-0024-1:completed\", \"kind\": \"answer\", \"occurred\": 8.636055576100274, \"request_id\": \"case-2-0024-1\", \"schema\": 1, \"sequence\": 73, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0025-1:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 46}, \"event_id\": \"case-2-0025-1:completed\", \"kind\": \"answer\", \"occurred\": 8.818889104179014, \"request_id\": \"case-2-0025-1\", \"schema\": 1, \"sequence\": 76, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0025-2:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 47}, \"event_id\": \"case-2-0025-2:completed\", \"kind\": \"answer\", \"occurred\": 9.018889104179014, \"request_id\": \"case-2-0025-2\", \"schema\": 1, \"sequence\": 77, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0026-2:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 50}, \"event_id\": \"case-2-0026-2:completed\", \"kind\": \"answer\", \"occurred\": 9.162821418437517, \"request_id\": \"case-2-0026-2\", \"schema\": 1, \"sequence\": 80, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0027-0:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 51}, \"event_id\": \"case-2-0027-0:completed\", \"kind\": \"answer\", \"occurred\": 9.430042094708906, \"request_id\": \"case-2-0027-0\", \"schema\": 1, \"sequence\": 81, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0028-0:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 54}, \"event_id\": \"case-2-0028-0:completed\", \"kind\": \"answer\", \"occurred\": 9.687786366750904, \"request_id\": \"case-2-0028-0\", \"schema\": 1, \"sequence\": 84, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0028-1:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 55}, \"event_id\": \"case-2-0028-1:completed\", \"kind\": \"answer\", \"occurred\": 9.787786366750904, \"request_id\": \"case-2-0028-1\", \"schema\": 1, \"sequence\": 85, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0029-1:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 58}, \"event_id\": \"case-2-0029-1:completed\", \"kind\": \"answer\", \"occurred\": 10.094308988906306, \"request_id\": \"case-2-0029-1\", \"schema\": 1, \"sequence\": 88, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0029-2:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 59}, \"event_id\": \"case-2-0029-2:completed\", \"kind\": \"answer\", \"occurred\": 10.194308988906306, \"request_id\": \"case-2-0029-2\", \"schema\": 1, \"sequence\": 89, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0030-2:completed": "{\"conversation\": \"beta-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 62}, \"event_id\": \"case-2-0030-2:completed\", \"kind\": \"answer\", \"occurred\": 10.535759341837583, \"request_id\": \"case-2-0030-2\", \"schema\": 1, \"sequence\": 92, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0031-0:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 63}, \"event_id\": \"case-2-0031-0:completed\", \"kind\": \"answer\", \"occurred\": 10.990513209927688, \"request_id\": \"case-2-0031-0\", \"schema\": 1, \"sequence\": 93, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0032-0:completed": "{\"conversation\": \"beta-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 66}, \"event_id\": \"case-2-0032-0:completed\", \"kind\": \"answer\", \"occurred\": 11.051265894843944, \"request_id\": \"case-2-0032-0\", \"schema\": 1, \"sequence\": 96, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0032-1:completed": "{\"conversation\": \"beta-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 67}, \"event_id\": \"case-2-0032-1:completed\", \"kind\": \"answer\", \"occurred\": 11.451265894843942, \"request_id\": \"case-2-0032-1\", \"schema\": 1, \"sequence\": 97, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0033-1:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 70}, \"event_id\": \"case-2-0033-1:completed\", \"kind\": \"answer\", \"occurred\": 11.369979169083765, \"request_id\": \"case-2-0033-1\", \"schema\": 1, \"sequence\": 100, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0033-2:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 71}, \"event_id\": \"case-2-0033-2:completed\", \"kind\": \"answer\", \"occurred\": 11.769979169083763, \"request_id\": \"case-2-0033-2\", \"schema\": 1, \"sequence\": 101, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0034-2:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 74}, \"event_id\": \"case-2-0034-2:completed\", \"kind\": \"answer\", \"occurred\": 11.709981832417988, \"request_id\": \"case-2-0034-2\", \"schema\": 1, \"sequence\": 104, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0035-0:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 75}, \"event_id\": \"case-2-0035-0:completed\", \"kind\": \"answer\", \"occurred\": 12.090922008126011, \"request_id\": \"case-2-0035-0\", \"schema\": 1, \"sequence\": 105, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0036-0:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 78}, \"event_id\": \"case-2-0036-0:completed\", \"kind\": \"answer\", \"occurred\": 12.450746967658784, \"request_id\": \"case-2-0036-0\", \"schema\": 1, \"sequence\": 108, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0036-1:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 79}, \"event_id\": \"case-2-0036-1:completed\", \"kind\": \"answer\", \"occurred\": 12.550746967658784, \"request_id\": \"case-2-0036-1\", \"schema\": 1, \"sequence\": 109, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0037-1:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 82}, \"event_id\": \"case-2-0037-1:completed\", \"kind\": \"answer\", \"occurred\": 12.813170387933793, \"request_id\": \"case-2-0037-1\", \"schema\": 1, \"sequence\": 112, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0037-2:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 83}, \"event_id\": \"case-2-0037-2:completed\", \"kind\": \"answer\", \"occurred\": 12.913170387933793, \"request_id\": \"case-2-0037-2\", \"schema\": 1, \"sequence\": 113, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0038-2:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 86}, \"event_id\": \"case-2-0038-2:completed\", \"kind\": \"answer\", \"occurred\": 13.24474769712646, \"request_id\": \"case-2-0038-2\", \"schema\": 1, \"sequence\": 116, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0039-0:completed": "{\"conversation\": \"beta-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 87}, \"event_id\": \"case-2-0039-0:completed\", \"kind\": \"answer\", \"occurred\": 13.433361789573985, \"request_id\": \"case-2-0039-0\", \"schema\": 1, \"sequence\": 117, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0040-0:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 90}, \"event_id\": \"case-2-0040-0:completed\", \"kind\": \"answer\", \"occurred\": 13.655596154495525, \"request_id\": \"case-2-0040-0\", \"schema\": 1, \"sequence\": 120, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0040-1:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 91}, \"event_id\": \"case-2-0040-1:completed\", \"kind\": \"answer\", \"occurred\": 13.755596154495525, \"request_id\": \"case-2-0040-1\", \"schema\": 1, \"sequence\": 121, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0041-1:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 94}, \"event_id\": \"case-2-0041-1:completed\", \"kind\": \"answer\", \"occurred\": 13.951542932974386, \"request_id\": \"case-2-0041-1\", \"schema\": 1, \"sequence\": 124, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0041-2:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 95}, \"event_id\": \"case-2-0041-2:completed\", \"kind\": \"answer\", \"occurred\": 14.051542932974385, \"request_id\": \"case-2-0041-2\", \"schema\": 1, \"sequence\": 125, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0042-2:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 98}, \"event_id\": \"case-2-0042-2:completed\", \"kind\": \"answer\", \"occurred\": 14.382086009049988, \"request_id\": \"case-2-0042-2\", \"schema\": 1, \"sequence\": 128, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0043-0:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 99}, \"event_id\": \"case-2-0043-0:completed\", \"kind\": \"answer\", \"occurred\": 14.66094167241526, \"request_id\": \"case-2-0043-0\", \"schema\": 1, \"sequence\": 129, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0044-0:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 102}, \"event_id\": \"case-2-0044-0:completed\", \"kind\": \"answer\", \"occurred\": 14.946856099306572, \"request_id\": \"case-2-0044-0\", \"schema\": 1, \"sequence\": 132, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0044-1:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 103}, \"event_id\": \"case-2-0044-1:completed\", \"kind\": \"answer\", \"occurred\": 14.946856099306572, \"request_id\": \"case-2-0044-1\", \"schema\": 1, \"sequence\": 133, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0045-1:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 106}, \"event_id\": \"case-2-0045-1:completed\", \"kind\": \"answer\", \"occurred\": 15.360637654357022, \"request_id\": \"case-2-0045-1\", \"schema\": 1, \"sequence\": 136, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0045-2:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 107}, \"event_id\": \"case-2-0045-2:completed\", \"kind\": \"answer\", \"occurred\": 15.360637654357022, \"request_id\": \"case-2-0045-2\", \"schema\": 1, \"sequence\": 137, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0046-2:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 110}, \"event_id\": \"case-2-0046-2:completed\", \"kind\": \"answer\", \"occurred\": 15.684786305227128, \"request_id\": \"case-2-0046-2\", \"schema\": 1, \"sequence\": 140, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0047-0:completed": "{\"conversation\": \"beta-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 111}, \"event_id\": \"case-2-0047-0:completed\", \"kind\": \"answer\", \"occurred\": 16.05522750483089, \"request_id\": \"case-2-0047-0\", \"schema\": 1, \"sequence\": 141, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0048-0:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 114}, \"event_id\": \"case-2-0048-0:completed\", \"kind\": \"answer\", \"occurred\": 16.353619082094248, \"request_id\": \"case-2-0048-0\", \"schema\": 1, \"sequence\": 144, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0048-1:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 115}, \"event_id\": \"case-2-0048-1:completed\", \"kind\": \"answer\", \"occurred\": 16.353619082094248, \"request_id\": \"case-2-0048-1\", \"schema\": 1, \"sequence\": 145, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0049-1:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 118}, \"event_id\": \"case-2-0049-1:completed\", \"kind\": \"answer\", \"occurred\": 16.673652771872288, \"request_id\": \"case-2-0049-1\", \"schema\": 1, \"sequence\": 148, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0049-2:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 119}, \"event_id\": \"case-2-0049-2:completed\", \"kind\": \"answer\", \"occurred\": 16.673652771872288, \"request_id\": \"case-2-0049-2\", \"schema\": 1, \"sequence\": 149, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0050-2:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 122}, \"event_id\": \"case-2-0050-2:completed\", \"kind\": \"answer\", \"occurred\": 16.946586720757036, \"request_id\": \"case-2-0050-2\", \"schema\": 1, \"sequence\": 152, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0051-0:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 123}, \"event_id\": \"case-2-0051-0:completed\", \"kind\": \"answer\", \"occurred\": 17.360419484356672, \"request_id\": \"case-2-0051-0\", \"schema\": 1, \"sequence\": 153, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0052-0:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 126}, \"event_id\": \"case-2-0052-0:completed\", \"kind\": \"answer\", \"occurred\": 17.703148257385067, \"request_id\": \"case-2-0052-0\", \"schema\": 1, \"sequence\": 156, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0052-1:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 127}, \"event_id\": \"case-2-0052-1:completed\", \"kind\": \"answer\", \"occurred\": 17.703148257385067, \"request_id\": \"case-2-0052-1\", \"schema\": 1, \"sequence\": 157, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0053-1:completed": "{\"conversation\": \"beta-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 130}, \"event_id\": \"case-2-0053-1:completed\", \"kind\": \"answer\", \"occurred\": 18.121974040021655, \"request_id\": \"case-2-0053-1\", \"schema\": 1, \"sequence\": 160, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0053-2:completed": "{\"conversation\": \"beta-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 131}, \"event_id\": \"case-2-0053-2:completed\", \"kind\": \"answer\", \"occurred\": 18.121974040021655, \"request_id\": \"case-2-0053-2\", \"schema\": 1, \"sequence\": 161, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0054-2:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 134}, \"event_id\": \"case-2-0054-2:completed\", \"kind\": \"answer\", \"occurred\": 18.462708707867833, \"request_id\": \"case-2-0054-2\", \"schema\": 1, \"sequence\": 164, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0055-0:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 135}, \"event_id\": \"case-2-0055-0:completed\", \"kind\": \"answer\", \"occurred\": 18.731254147829866, \"request_id\": \"case-2-0055-0\", \"schema\": 1, \"sequence\": 165, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0056-0:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 138}, \"event_id\": \"case-2-0056-0:completed\", \"kind\": \"answer\", \"occurred\": 19.03488925963864, \"request_id\": \"case-2-0056-0\", \"schema\": 1, \"sequence\": 168, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0056-1:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 139}, \"event_id\": \"case-2-0056-1:completed\", \"kind\": \"answer\", \"occurred\": 19.13488925963864, \"request_id\": \"case-2-0056-1\", \"schema\": 1, \"sequence\": 169, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0057-1:completed": "{\"conversation\": \"beta-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 142}, \"event_id\": \"case-2-0057-1:completed\", \"kind\": \"answer\", \"occurred\": 19.434280801495994, \"request_id\": \"case-2-0057-1\", \"schema\": 1, \"sequence\": 172, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0057-2:completed": "{\"conversation\": \"beta-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 143}, \"event_id\": \"case-2-0057-2:completed\", \"kind\": \"answer\", \"occurred\": 19.534280801495996, \"request_id\": \"case-2-0057-2\", \"schema\": 1, \"sequence\": 173, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0058-0:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 144}, \"event_id\": \"case-2-0058-0:completed\", \"kind\": \"answer\", \"occurred\": 25.269394822883623, \"request_id\": \"case-2-0058-0\", \"schema\": 1, \"sequence\": 174, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0058-2:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 146}, \"event_id\": \"case-2-0058-2:completed\", \"kind\": \"answer\", \"occurred\": 19.769394822883545, \"request_id\": \"case-2-0058-2\", \"schema\": 1, \"sequence\": 176, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0059-0:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 147}, \"event_id\": \"case-2-0059-0:completed\", \"kind\": \"answer\", \"occurred\": 19.947245776883044, \"request_id\": \"case-2-0059-0\", \"schema\": 1, \"sequence\": 177, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}",
+        "case-2-0059-1:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 148}, \"event_id\": \"case-2-0059-1:completed\", \"kind\": \"answer\", \"occurred\": 25.647245776883125, \"request_id\": \"case-2-0059-1\", \"schema\": 1, \"sequence\": 178, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\"}"
+      },
+      "memory": {
+        "alpha:alpha-conversation-0": "{\"version\": 176, \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\", \"deleted\": false, \"reference\": \"\"}",
+        "alpha:alpha-conversation-1": "{\"version\": 177, \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\", \"deleted\": false, \"reference\": \"\"}",
+        "alpha:alpha-conversation-2": "{\"version\": 178, \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\", \"deleted\": false, \"reference\": \"\"}",
+        "alpha:alpha-conversation-3": "{\"version\": 47, \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\", \"deleted\": false, \"reference\": \"\"}",
+        "beta:beta-conversation-0": "{\"version\": 172, \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\", \"deleted\": false, \"reference\": \"\"}",
+        "beta:beta-conversation-1": "{\"version\": 173, \"text\": \"Dear Professor, may I request an extension? Thank you for considering my request.\", \"deleted\": false, \"reference\": \"\"}"
+      }
+    },
+    "stored_results": 86,
+    "usage_charges": 0
+  },
+  "mitigation_order": [
+    "deadline",
+    "idempotency",
+    "retry",
+    "attempt-timeout"
+  ],
+  "pending_requests": 0,
+  "simulated_seconds": 60.0,
+  "tenant_counts": {
+    "alpha": {
+      "completed": 71,
+      "offered": 124,
+      "timed-out": 53
+    },
+    "beta": {
+      "completed": 14,
+      "offered": 26,
+      "timed-out": 12
+    }
+  },
+  "title": "AI writing assistant",
+  "week06": {
+    "keys": {
+      "n0": 6,
+      "n1": 6,
+      "n2": 6
+    },
+    "leaders": {
+      "n0": "n0",
+      "n1": "n0",
+      "n2": "n0"
+    },
+    "operations": 172,
+    "rpc_count": 864,
+    "shared_labels": {
+      "n0": {},
+      "n1": {},
+      "n2": {}
+    }
+  }
+}
