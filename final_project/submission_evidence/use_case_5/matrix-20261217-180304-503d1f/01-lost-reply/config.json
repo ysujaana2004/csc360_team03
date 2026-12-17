@@ -1,0 +1,97 @@
+{
+  "allowed_lateness": 5.0,
+  "attempt_timeout": 2.0,
+  "backoff": "exponential",
+  "breaker_cooldown": 2.0,
+  "breaker_threshold": 2,
+  "cancel_remote": false,
+  "case": {
+    "defaults": {
+      "atomic_commit": "TWO_PC",
+      "leader_election": "RAFT_STYLE",
+      "leader_replication": "SINGLE_LEADER",
+      "processing_guarantees": "EXACTLY_ONCE"
+    },
+    "number": 5,
+    "question": "How can the service retry uncertain work and finish delayed bookkeeping without turning one purchase into two?",
+    "service_seconds": 0.45,
+    "situation": "You buy a resume review from the service for one credit. Clicking again while waiting must return the same purchase without another charge.",
+    "slug": "paid-report",
+    "suggested_faults": [
+      "lost-reply",
+      "broker-outage",
+      "duplicate-events"
+    ],
+    "summary_fraction": 0.8,
+    "title": "AI reports with fictional credits"
+  },
+  "command": "/private/tmp/claude-501/s/137564716300/scratchpad/venv/bin/python final_project/distributed_ai_lab.py matrix --use-case 5 --duration 60s --recover-at 25s --event-use archive --event-use usage --messaging-streaming STREAM --messaging-use events --atomic-commit TWO_PC --runners 3 --mitigation deadline --mitigation idempotency --mitigation retry --mitigation attempt-timeout --deadline 8s --attempt-timeout 2s --max-attempts 3 --backoff exponential --jitter on --outbox on --inbox on --problems lost-reply broker-outage duplicate-events",
+  "compaction": false,
+  "consumers": 2,
+  "dead_letter": false,
+  "deadline": 8.0,
+  "duration": 60.0,
+  "event_key": "conversation",
+  "event_uses": [
+    "archive",
+    "usage"
+  ],
+  "exploratory": false,
+  "faults": [
+    {
+      "at": 5.0,
+      "name": "lost-reply"
+    }
+  ],
+  "idempotent_consumers": false,
+  "inbox": true,
+  "instructor_commit": "288d483034b9897e85aae54a9855254b2939a715",
+  "jitter": true,
+  "late_policy": "revise",
+  "max_attempts": 3,
+  "messaging": "STREAM",
+  "messaging_use": "events",
+  "min_in_sync": 2,
+  "mitigations": [
+    "deadline",
+    "idempotency",
+    "retry",
+    "attempt-timeout"
+  ],
+  "modes": {
+    "atomic_commit": "TWO_PC",
+    "conflicts": "APP_RECONCILE",
+    "leader_election": "RAFT_STYLE",
+    "leader_replication": "SINGLE_LEADER",
+    "partitioning": "HASH_MOD",
+    "processing_guarantees": "EXACTLY_ONCE",
+    "replication": "STATE",
+    "request_routing": "FORWARD",
+    "resume": "LOG",
+    "session_models": "NO_SESSION",
+    "write_completion": "ACK_QUORUM"
+  },
+  "outbox": true,
+  "partitions": 3,
+  "pending_limit": 200,
+  "producer_acks": "all",
+  "queue_limit": 20,
+  "rate": 3.0,
+  "rate_limit": 5.0,
+  "rate_policy": "token-bucket",
+  "recover_at": 25.0,
+  "replay": false,
+  "repository_commit": "288d483034b9897e85aae54a9855254b2939a715",
+  "requests": 60,
+  "retention": 120.0,
+  "retry_policy": "transient",
+  "runner_capacity": 2,
+  "runners": 3,
+  "seed": 7,
+  "state_location": "local",
+  "state_recovery": "changelog",
+  "time_basis": "event",
+  "window_advance": 10.0,
+  "window_size": 10.0,
+  "workers": 4
+}

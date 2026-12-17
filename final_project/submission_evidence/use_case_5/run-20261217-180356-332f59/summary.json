@@ -1,0 +1,219 @@
+{
+  "active_ai_worker_calls_at_stop": 0,
+  "case": 5,
+  "counts": {
+    "accepted_submissions": 15,
+    "ai_worker_completions": 15,
+    "ai_worker_starts": 15,
+    "completed": 14,
+    "duplicate_requests_suppressed": 1,
+    "entered_attempt-timeout": 15,
+    "entered_deadline": 16,
+    "entered_idempotency": 16,
+    "entered_retry": 15,
+    "expired_jobs_discarded": 50,
+    "late_ai_worker_completions": 2,
+    "offered": 66,
+    "owner_n0": 4,
+    "owner_n1": 4,
+    "owner_n2": 5,
+    "peak_ai_worker_active": 3,
+    "submitted": 66,
+    "timed-out": 52,
+    "transport_attempts": 15
+  },
+  "exploratory": false,
+  "fault_order": [
+    "broker-outage"
+  ],
+  "latency": {
+    "note": "Caller outcomes, including failures; pending work is reported separately.",
+    "p50": 8.0,
+    "p95": 8.0,
+    "samples": 66,
+    "unit": "simulated seconds"
+  },
+  "messaging": {
+    "counters": {
+      "archive_updates": 13,
+      "deliveries": 237,
+      "handled_execution": 66,
+      "peak_outbox": 50,
+      "peak_retained": 79,
+      "processed": 26,
+      "published": 79,
+      "records_removed": 0
+    },
+    "cursors": [
+      {
+        "partition": 0,
+        "position": 79,
+        "reader": "archive"
+      },
+      {
+        "partition": 1,
+        "position": 75,
+        "reader": "archive"
+      },
+      {
+        "partition": 2,
+        "position": 77,
+        "reader": "archive"
+      },
+      {
+        "partition": 0,
+        "position": 79,
+        "reader": "execution"
+      },
+      {
+        "partition": 1,
+        "position": 75,
+        "reader": "execution"
+      },
+      {
+        "partition": 2,
+        "position": 77,
+        "reader": "execution"
+      },
+      {
+        "partition": 0,
+        "position": 79,
+        "reader": "usage"
+      },
+      {
+        "partition": 1,
+        "position": 75,
+        "reader": "usage"
+      },
+      {
+        "partition": 2,
+        "position": 77,
+        "reader": "usage"
+      }
+    ],
+    "duplicate_usage_charges": 0,
+    "outbox_pending": 0,
+    "reader_lag": [
+      {
+        "partition": 0,
+        "pending_records": 0,
+        "reader": "archive"
+      },
+      {
+        "partition": 1,
+        "pending_records": 0,
+        "reader": "archive"
+      },
+      {
+        "partition": 2,
+        "pending_records": 0,
+        "reader": "archive"
+      },
+      {
+        "partition": 0,
+        "pending_records": 0,
+        "reader": "usage"
+      },
+      {
+        "partition": 1,
+        "pending_records": 0,
+        "reader": "usage"
+      },
+      {
+        "partition": 2,
+        "pending_records": 0,
+        "reader": "usage"
+      },
+      {
+        "partition": 0,
+        "pending_records": 0,
+        "reader": "execution"
+      },
+      {
+        "partition": 1,
+        "pending_records": 0,
+        "reader": "execution"
+      },
+      {
+        "partition": 2,
+        "pending_records": 0,
+        "reader": "execution"
+      }
+    ],
+    "retained_events": 79,
+    "state": {
+      "archive": {
+        "case-5-0000-0:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 0}, \"event_id\": \"case-5-0000-0:completed\", \"kind\": \"answer\", \"occurred\": 0.6971682051471737, \"request_id\": \"case-5-0000-0\", \"schema\": 1, \"sequence\": 0, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Prepared report: fictional analysis completed.\"}",
+        "case-5-0001-0:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 1}, \"event_id\": \"case-5-0001-0:completed\", \"kind\": \"answer\", \"occurred\": 0.9458240050442654, \"request_id\": \"case-5-0001-0\", \"schema\": 1, \"sequence\": 3, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Prepared report: fictional analysis completed.\"}",
+        "case-5-0002-0:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 3}, \"event_id\": \"case-5-0002-0:completed\", \"kind\": \"answer\", \"occurred\": 1.3867492185195571, \"request_id\": \"case-5-0002-0\", \"schema\": 1, \"sequence\": 6, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Prepared report: fictional analysis completed.\"}",
+        "case-5-0003-0:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 4}, \"event_id\": \"case-5-0003-0:completed\", \"kind\": \"answer\", \"occurred\": 1.7963283424018959, \"request_id\": \"case-5-0003-0\", \"schema\": 1, \"sequence\": 9, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Prepared report: fictional analysis completed.\"}",
+        "case-5-0004-0:completed": "{\"conversation\": \"beta-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 5}, \"event_id\": \"case-5-0004-0:completed\", \"kind\": \"answer\", \"occurred\": 1.9022843530069364, \"request_id\": \"case-5-0004-0\", \"schema\": 1, \"sequence\": 12, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Prepared report: fictional analysis completed.\"}",
+        "case-5-0005-0:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 6}, \"event_id\": \"case-5-0005-0:completed\", \"kind\": \"answer\", \"occurred\": 2.650587609642262, \"request_id\": \"case-5-0005-0\", \"schema\": 1, \"sequence\": 15, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Prepared report: fictional analysis completed.\"}",
+        "case-5-0006-0:completed": "{\"conversation\": \"alpha-conversation-2\", \"data\": {\"reference\": \"\", \"submission\": 7}, \"event_id\": \"case-5-0006-0:completed\", \"kind\": \"answer\", \"occurred\": 3.755725919006727, \"request_id\": \"case-5-0006-0\", \"schema\": 1, \"sequence\": 18, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Prepared report: fictional analysis completed.\"}",
+        "case-5-0007-0:completed": "{\"conversation\": \"beta-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 8}, \"event_id\": \"case-5-0007-0:completed\", \"kind\": \"answer\", \"occurred\": 3.132129671539703, \"request_id\": \"case-5-0007-0\", \"schema\": 1, \"sequence\": 21, \"telemetry\": {}, \"tenant\": \"beta\", \"text\": \"Prepared report: fictional analysis completed.\"}",
+        "case-5-0008-0:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 9}, \"event_id\": \"case-5-0008-0:completed\", \"kind\": \"answer\", \"occurred\": 3.2355267283383493, \"request_id\": \"case-5-0008-0\", \"schema\": 1, \"sequence\": 24, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Prepared report: fictional analysis completed.\"}",
+        "case-5-0009-0:completed": "{\"conversation\": \"alpha-conversation-3\", \"data\": {\"reference\": \"\", \"submission\": 10}, \"event_id\": \"case-5-0009-0:completed\", \"kind\": \"answer\", \"occurred\": 5.084688029459243, \"request_id\": \"case-5-0009-0\", \"schema\": 1, \"sequence\": 27, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Prepared report: fictional analysis completed.\"}",
+        "case-5-0011-0:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 12}, \"event_id\": \"case-5-0011-0:completed\", \"kind\": \"answer\", \"occurred\": 4.317072568307481, \"request_id\": \"case-5-0011-0\", \"schema\": 1, \"sequence\": 33, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Prepared report: fictional analysis completed.\"}",
+        "case-5-0012-0:completed": "{\"conversation\": \"alpha-conversation-0\", \"data\": {\"reference\": \"\", \"submission\": 14}, \"event_id\": \"case-5-0012-0:completed\", \"kind\": \"answer\", \"occurred\": 4.536546490667823, \"request_id\": \"case-5-0012-0\", \"schema\": 1, \"sequence\": 36, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Prepared report: fictional analysis completed.\"}",
+        "case-5-0059-0:completed": "{\"conversation\": \"alpha-conversation-1\", \"data\": {\"reference\": \"\", \"submission\": 65}, \"event_id\": \"case-5-0059-0:completed\", \"kind\": \"answer\", \"occurred\": 26.78521642713355, \"request_id\": \"case-5-0059-0\", \"schema\": 1, \"sequence\": 177, \"telemetry\": {}, \"tenant\": \"alpha\", \"text\": \"Prepared report: fictional analysis completed.\"}"
+      },
+      "usage": {
+        "case-5-0000-0": "1",
+        "case-5-0001-0": "1",
+        "case-5-0002-0": "1",
+        "case-5-0003-0": "1",
+        "case-5-0004-0": "1",
+        "case-5-0005-0": "1",
+        "case-5-0006-0": "1",
+        "case-5-0007-0": "1",
+        "case-5-0008-0": "1",
+        "case-5-0009-0": "1",
+        "case-5-0011-0": "1",
+        "case-5-0012-0": "1",
+        "case-5-0059-0": "1"
+      }
+    },
+    "stored_results": 13,
+    "usage_charges": 13
+  },
+  "mitigation_order": [
+    "deadline",
+    "idempotency",
+    "retry",
+    "attempt-timeout"
+  ],
+  "pending_requests": 0,
+  "simulated_seconds": 60.0,
+  "tenant_counts": {
+    "alpha": {
+      "completed": 12,
+      "offered": 55,
+      "timed-out": 43
+    },
+    "beta": {
+      "completed": 2,
+      "offered": 11,
+      "timed-out": 9
+    }
+  },
+  "title": "AI reports with fictional credits",
+  "week06": {
+    "keys": {
+      "n0": 22,
+      "n1": 23,
+      "n2": 25
+    },
+    "leaders": {
+      "n0": "n0",
+      "n1": "n0",
+      "n2": "n0"
+    },
+    "operations": 39,
+    "rpc_count": 204,
+    "shared_labels": {
+      "n0": {},
+      "n1": {},
+      "n2": {}
+    }
+  }
+}

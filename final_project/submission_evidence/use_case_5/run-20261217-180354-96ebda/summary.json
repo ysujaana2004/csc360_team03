@@ -1,0 +1,212 @@
+{
+  "active_ai_worker_calls_at_stop": 0,
+  "case": 5,
+  "counts": {
+    "accepted_submissions": 60,
+    "ai_worker_completions": 60,
+    "ai_worker_starts": 60,
+    "completed": 66,
+    "duplicate_requests_joined": 1,
+    "duplicate_requests_suppressed": 5,
+    "entered_attempt-timeout": 60,
+    "entered_deadline": 66,
+    "entered_idempotency": 66,
+    "entered_retry": 60,
+    "offered": 66,
+    "owner_n0": 23,
+    "owner_n1": 19,
+    "owner_n2": 18,
+    "peak_ai_worker_active": 2,
+    "submitted": 66,
+    "transport_attempts": 60
+  },
+  "exploratory": false,
+  "fault_order": [],
+  "latency": {
+    "note": "Caller outcomes, including failures; pending work is reported separately.",
+    "p50": 0.425824,
+    "p95": 0.531558,
+    "samples": 66,
+    "unit": "simulated seconds"
+  },
+  "messaging": {
+    "counters": {
+      "deliveries": 120,
+      "peak_outbox": 1,
+      "peak_retained": 2,
+      "processed": 60,
+      "published": 60
+    },
+    "cursors": [
+      {
+        "partition": 0,
+        "position": 60,
+        "reader": "execution"
+      },
+      {
+        "partition": 1,
+        "position": 57,
+        "reader": "execution"
+      },
+      {
+        "partition": 2,
+        "position": 59,
+        "reader": "execution"
+      },
+      {
+        "partition": 0,
+        "position": 60,
+        "reader": "usage"
+      },
+      {
+        "partition": 1,
+        "position": 57,
+        "reader": "usage"
+      },
+      {
+        "partition": 2,
+        "position": 59,
+        "reader": "usage"
+      }
+    ],
+    "duplicate_usage_charges": 0,
+    "outbox_pending": 0,
+    "reader_lag": [
+      {
+        "partition": 0,
+        "pending_records": 0,
+        "reader": "usage"
+      },
+      {
+        "partition": 1,
+        "pending_records": 0,
+        "reader": "usage"
+      },
+      {
+        "partition": 2,
+        "pending_records": 0,
+        "reader": "usage"
+      },
+      {
+        "partition": 0,
+        "pending_records": 0,
+        "reader": "execution"
+      },
+      {
+        "partition": 1,
+        "pending_records": 0,
+        "reader": "execution"
+      },
+      {
+        "partition": 2,
+        "pending_records": 0,
+        "reader": "execution"
+      }
+    ],
+    "retained_events": 0,
+    "state": {
+      "usage": {
+        "case-5-0000-0": "1",
+        "case-5-0001-0": "1",
+        "case-5-0002-0": "1",
+        "case-5-0003-0": "1",
+        "case-5-0004-0": "1",
+        "case-5-0005-0": "1",
+        "case-5-0006-0": "1",
+        "case-5-0007-0": "1",
+        "case-5-0008-0": "1",
+        "case-5-0009-0": "1",
+        "case-5-0010-0": "1",
+        "case-5-0011-0": "1",
+        "case-5-0012-0": "1",
+        "case-5-0013-0": "1",
+        "case-5-0014-0": "1",
+        "case-5-0015-0": "1",
+        "case-5-0016-0": "1",
+        "case-5-0017-0": "1",
+        "case-5-0018-0": "1",
+        "case-5-0019-0": "1",
+        "case-5-0020-0": "1",
+        "case-5-0021-0": "1",
+        "case-5-0022-0": "1",
+        "case-5-0023-0": "1",
+        "case-5-0024-0": "1",
+        "case-5-0025-0": "1",
+        "case-5-0026-0": "1",
+        "case-5-0027-0": "1",
+        "case-5-0028-0": "1",
+        "case-5-0029-0": "1",
+        "case-5-0030-0": "1",
+        "case-5-0031-0": "1",
+        "case-5-0032-0": "1",
+        "case-5-0033-0": "1",
+        "case-5-0034-0": "1",
+        "case-5-0035-0": "1",
+        "case-5-0036-0": "1",
+        "case-5-0037-0": "1",
+        "case-5-0038-0": "1",
+        "case-5-0039-0": "1",
+        "case-5-0040-0": "1",
+        "case-5-0041-0": "1",
+        "case-5-0042-0": "1",
+        "case-5-0043-0": "1",
+        "case-5-0044-0": "1",
+        "case-5-0045-0": "1",
+        "case-5-0046-0": "1",
+        "case-5-0047-0": "1",
+        "case-5-0048-0": "1",
+        "case-5-0049-0": "1",
+        "case-5-0050-0": "1",
+        "case-5-0051-0": "1",
+        "case-5-0052-0": "1",
+        "case-5-0053-0": "1",
+        "case-5-0054-0": "1",
+        "case-5-0055-0": "1",
+        "case-5-0056-0": "1",
+        "case-5-0057-0": "1",
+        "case-5-0058-0": "1",
+        "case-5-0059-0": "1"
+      }
+    },
+    "stored_results": 60,
+    "usage_charges": 60
+  },
+  "mitigation_order": [
+    "deadline",
+    "idempotency",
+    "retry",
+    "attempt-timeout"
+  ],
+  "pending_requests": 0,
+  "simulated_seconds": 60.0,
+  "tenant_counts": {
+    "alpha": {
+      "completed": 55,
+      "offered": 55
+    },
+    "beta": {
+      "completed": 11,
+      "offered": 11
+    }
+  },
+  "title": "AI reports with fictional credits",
+  "week06": {
+    "keys": {
+      "n0": 85,
+      "n1": 101,
+      "n2": 104
+    },
+    "leaders": {
+      "n0": "n0",
+      "n1": "n0",
+      "n2": "n0"
+    },
+    "operations": 180,
+    "rpc_count": 902,
+    "shared_labels": {
+      "n0": {},
+      "n1": {},
+      "n2": {}
+    }
+  }
+}

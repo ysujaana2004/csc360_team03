@@ -1,0 +1,7047 @@
+[
+ {
+  "run": "matrix-20261217-180259-86276f/00-baseline",
+  "faults": [],
+  "mitigations": [],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 66,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 66
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 66,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 66,
+  "missing_charge": 0,
+  "double_charge": 6,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.12,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": false,
+   "transaction": true,
+   "stored": true,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "matrix-20261217-180259-86276f/01-lost-reply",
+  "faults": [
+   "lost-reply"
+  ],
+  "mitigations": [],
+  "offered": 66,
+  "fresh_within_8s": 16,
+  "status": {
+   "completed": 16,
+   "dependency-error": 50
+  },
+  "completed_late": 0,
+  "max_wait": 0.536,
+  "pending": 0,
+  "worker_starts": 66,
+  "repeat_ids": 6,
+  "tx_ok_ids": 14,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 16
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 14,
+  "archive_records": 16,
+  "archive_ids": 14,
+  "extra_archive": 0,
+  "missing_archive": 46,
+  "usage_total": 16,
+  "missing_charge": 46,
+  "double_charge": 2,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 4.82,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "matrix-20261217-180259-86276f/02-broker-outage",
+  "faults": [
+   "broker-outage"
+  ],
+  "mitigations": [],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 66,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 66
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 16,
+  "archive_ids": 14,
+  "extra_archive": 0,
+  "missing_archive": 46,
+  "usage_total": 16,
+  "missing_charge": 46,
+  "double_charge": 2,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 4.82,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "matrix-20261217-180259-86276f/03-duplicate-events",
+  "faults": [
+   "duplicate-events"
+  ],
+  "mitigations": [],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 66,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 66
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 116,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 116,
+  "missing_charge": 0,
+  "double_charge": 48,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.12,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "matrix-20261217-180259-86276f/04-lost-reply-then-broker-outage",
+  "faults": [
+   "lost-reply",
+   "broker-outage"
+  ],
+  "mitigations": [],
+  "offered": 66,
+  "fresh_within_8s": 16,
+  "status": {
+   "completed": 16,
+   "dependency-error": 50
+  },
+  "completed_late": 0,
+  "max_wait": 0.536,
+  "pending": 0,
+  "worker_starts": 66,
+  "repeat_ids": 6,
+  "tx_ok_ids": 14,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 16
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 14,
+  "archive_records": 16,
+  "archive_ids": 14,
+  "extra_archive": 0,
+  "missing_archive": 46,
+  "usage_total": 16,
+  "missing_charge": 46,
+  "double_charge": 2,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 4.82,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "matrix-20261217-180259-86276f/05-lost-reply-then-duplicate-events",
+  "faults": [
+   "lost-reply",
+   "duplicate-events"
+  ],
+  "mitigations": [],
+  "offered": 66,
+  "fresh_within_8s": 16,
+  "status": {
+   "completed": 16,
+   "dependency-error": 50
+  },
+  "completed_late": 0,
+  "max_wait": 0.536,
+  "pending": 0,
+  "worker_starts": 66,
+  "repeat_ids": 6,
+  "tx_ok_ids": 14,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 16
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 14,
+  "archive_records": 16,
+  "archive_ids": 14,
+  "extra_archive": 0,
+  "missing_archive": 46,
+  "usage_total": 16,
+  "missing_charge": 46,
+  "double_charge": 2,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 4.82,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "matrix-20261217-180259-86276f/06-broker-outage-then-lost-reply",
+  "faults": [
+   "broker-outage",
+   "lost-reply"
+  ],
+  "mitigations": [],
+  "offered": 66,
+  "fresh_within_8s": 32,
+  "status": {
+   "completed": 32,
+   "dependency-error": 34
+  },
+  "completed_late": 0,
+  "max_wait": 0.536,
+  "pending": 0,
+  "worker_starts": 66,
+  "repeat_ids": 6,
+  "tx_ok_ids": 29,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 32
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 29,
+  "archive_records": 16,
+  "archive_ids": 14,
+  "extra_archive": 0,
+  "missing_archive": 46,
+  "usage_total": 16,
+  "missing_charge": 46,
+  "double_charge": 2,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 4.82,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "matrix-20261217-180259-86276f/07-broker-outage-then-duplicate-events",
+  "faults": [
+   "broker-outage",
+   "duplicate-events"
+  ],
+  "mitigations": [],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 66,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 66
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 16,
+  "archive_ids": 14,
+  "extra_archive": 0,
+  "missing_archive": 46,
+  "usage_total": 16,
+  "missing_charge": 46,
+  "double_charge": 2,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 4.82,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "matrix-20261217-180259-86276f/08-duplicate-events-then-lost-reply",
+  "faults": [
+   "duplicate-events",
+   "lost-reply"
+  ],
+  "mitigations": [],
+  "offered": 66,
+  "fresh_within_8s": 32,
+  "status": {
+   "completed": 32,
+   "dependency-error": 34
+  },
+  "completed_late": 0,
+  "max_wait": 0.536,
+  "pending": 0,
+  "worker_starts": 66,
+  "repeat_ids": 6,
+  "tx_ok_ids": 29,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 32
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 29,
+  "archive_records": 48,
+  "archive_ids": 29,
+  "extra_archive": 0,
+  "missing_archive": 31,
+  "usage_total": 48,
+  "missing_charge": 31,
+  "double_charge": 17,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 9.82,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "matrix-20261217-180259-86276f/09-duplicate-events-then-broker-outage",
+  "faults": [
+   "duplicate-events",
+   "broker-outage"
+  ],
+  "mitigations": [],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 66,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 66
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 48,
+  "archive_ids": 29,
+  "extra_archive": 0,
+  "missing_archive": 31,
+  "usage_total": 48,
+  "missing_charge": 31,
+  "double_charge": 17,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 9.82,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "matrix-20261217-180259-86276f/10-lost-reply-then-broker-outage-then-duplicate-events",
+  "faults": [
+   "lost-reply",
+   "broker-outage",
+   "duplicate-events"
+  ],
+  "mitigations": [],
+  "offered": 66,
+  "fresh_within_8s": 16,
+  "status": {
+   "completed": 16,
+   "dependency-error": 50
+  },
+  "completed_late": 0,
+  "max_wait": 0.536,
+  "pending": 0,
+  "worker_starts": 66,
+  "repeat_ids": 6,
+  "tx_ok_ids": 14,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 16
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 14,
+  "archive_records": 16,
+  "archive_ids": 14,
+  "extra_archive": 0,
+  "missing_archive": 46,
+  "usage_total": 16,
+  "missing_charge": 46,
+  "double_charge": 2,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 4.82,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "matrix-20261217-180259-86276f/11-lost-reply-then-duplicate-events-then-broker-outage",
+  "faults": [
+   "lost-reply",
+   "duplicate-events",
+   "broker-outage"
+  ],
+  "mitigations": [],
+  "offered": 66,
+  "fresh_within_8s": 16,
+  "status": {
+   "completed": 16,
+   "dependency-error": 50
+  },
+  "completed_late": 0,
+  "max_wait": 0.536,
+  "pending": 0,
+  "worker_starts": 66,
+  "repeat_ids": 6,
+  "tx_ok_ids": 14,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 16
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 14,
+  "archive_records": 16,
+  "archive_ids": 14,
+  "extra_archive": 0,
+  "missing_archive": 46,
+  "usage_total": 16,
+  "missing_charge": 46,
+  "double_charge": 2,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 4.82,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "matrix-20261217-180259-86276f/12-broker-outage-then-lost-reply-then-duplicate-events",
+  "faults": [
+   "broker-outage",
+   "lost-reply",
+   "duplicate-events"
+  ],
+  "mitigations": [],
+  "offered": 66,
+  "fresh_within_8s": 32,
+  "status": {
+   "completed": 32,
+   "dependency-error": 34
+  },
+  "completed_late": 0,
+  "max_wait": 0.536,
+  "pending": 0,
+  "worker_starts": 66,
+  "repeat_ids": 6,
+  "tx_ok_ids": 29,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 32
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 29,
+  "archive_records": 16,
+  "archive_ids": 14,
+  "extra_archive": 0,
+  "missing_archive": 46,
+  "usage_total": 16,
+  "missing_charge": 46,
+  "double_charge": 2,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 4.82,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "matrix-20261217-180259-86276f/13-broker-outage-then-duplicate-events-then-lost-reply",
+  "faults": [
+   "broker-outage",
+   "duplicate-events",
+   "lost-reply"
+  ],
+  "mitigations": [],
+  "offered": 66,
+  "fresh_within_8s": 49,
+  "status": {
+   "completed": 49,
+   "dependency-error": 17
+  },
+  "completed_late": 0,
+  "max_wait": 0.536,
+  "pending": 0,
+  "worker_starts": 66,
+  "repeat_ids": 6,
+  "tx_ok_ids": 44,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 49
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 44,
+  "archive_records": 16,
+  "archive_ids": 14,
+  "extra_archive": 0,
+  "missing_archive": 46,
+  "usage_total": 16,
+  "missing_charge": 46,
+  "double_charge": 2,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 4.82,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "matrix-20261217-180259-86276f/14-duplicate-events-then-lost-reply-then-broker-outage",
+  "faults": [
+   "duplicate-events",
+   "lost-reply",
+   "broker-outage"
+  ],
+  "mitigations": [],
+  "offered": 66,
+  "fresh_within_8s": 32,
+  "status": {
+   "completed": 32,
+   "dependency-error": 34
+  },
+  "completed_late": 0,
+  "max_wait": 0.536,
+  "pending": 0,
+  "worker_starts": 66,
+  "repeat_ids": 6,
+  "tx_ok_ids": 29,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 32
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 29,
+  "archive_records": 48,
+  "archive_ids": 29,
+  "extra_archive": 0,
+  "missing_archive": 31,
+  "usage_total": 48,
+  "missing_charge": 31,
+  "double_charge": 17,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 9.82,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "matrix-20261217-180259-86276f/15-duplicate-events-then-broker-outage-then-lost-reply",
+  "faults": [
+   "duplicate-events",
+   "broker-outage",
+   "lost-reply"
+  ],
+  "mitigations": [],
+  "offered": 66,
+  "fresh_within_8s": 49,
+  "status": {
+   "completed": 49,
+   "dependency-error": 17
+  },
+  "completed_late": 0,
+  "max_wait": 0.536,
+  "pending": 0,
+  "worker_starts": 66,
+  "repeat_ids": 6,
+  "tx_ok_ids": 44,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 49
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 44,
+  "archive_records": 48,
+  "archive_ids": 29,
+  "extra_archive": 0,
+  "missing_archive": 31,
+  "usage_total": 48,
+  "missing_charge": 31,
+  "double_charge": 17,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 9.82,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "matrix-20261217-180304-503d1f/00-baseline",
+  "faults": [],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.22,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180304-503d1f/01-lost-reply",
+  "faults": [
+   "lost-reply"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 1.261,
+  "pending": 0,
+  "worker_starts": 106,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 46,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.62,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180304-503d1f/02-broker-outage",
+  "faults": [
+   "broker-outage"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 28.52,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180304-503d1f/03-duplicate-events",
+  "faults": [
+   "duplicate-events"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.22,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180304-503d1f/04-lost-reply-then-broker-outage",
+  "faults": [
+   "lost-reply",
+   "broker-outage"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 1.261,
+  "pending": 0,
+  "worker_starts": 106,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 46,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 27.52,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180304-503d1f/05-lost-reply-then-duplicate-events",
+  "faults": [
+   "lost-reply",
+   "duplicate-events"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 1.261,
+  "pending": 0,
+  "worker_starts": 106,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 46,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.62,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180304-503d1f/06-broker-outage-then-lost-reply",
+  "faults": [
+   "broker-outage",
+   "lost-reply"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 1.261,
+  "pending": 0,
+  "worker_starts": 91,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 31,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 28.52,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180304-503d1f/07-broker-outage-then-duplicate-events",
+  "faults": [
+   "broker-outage",
+   "duplicate-events"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 28.52,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180304-503d1f/08-duplicate-events-then-lost-reply",
+  "faults": [
+   "duplicate-events",
+   "lost-reply"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 1.261,
+  "pending": 0,
+  "worker_starts": 91,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 31,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.62,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180304-503d1f/09-duplicate-events-then-broker-outage",
+  "faults": [
+   "duplicate-events",
+   "broker-outage"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 27.42,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180304-503d1f/10-lost-reply-then-broker-outage-then-duplicate-events",
+  "faults": [
+   "lost-reply",
+   "broker-outage",
+   "duplicate-events"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 1.261,
+  "pending": 0,
+  "worker_starts": 106,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 46,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 27.52,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180304-503d1f/11-lost-reply-then-duplicate-events-then-broker-outage",
+  "faults": [
+   "lost-reply",
+   "duplicate-events",
+   "broker-outage"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 1.261,
+  "pending": 0,
+  "worker_starts": 106,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 46,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 26.42,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180304-503d1f/12-broker-outage-then-lost-reply-then-duplicate-events",
+  "faults": [
+   "broker-outage",
+   "lost-reply",
+   "duplicate-events"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 1.261,
+  "pending": 0,
+  "worker_starts": 91,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 31,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 28.52,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180304-503d1f/13-broker-outage-then-duplicate-events-then-lost-reply",
+  "faults": [
+   "broker-outage",
+   "duplicate-events",
+   "lost-reply"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 1.261,
+  "pending": 0,
+  "worker_starts": 76,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 16,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 28.52,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180304-503d1f/14-duplicate-events-then-lost-reply-then-broker-outage",
+  "faults": [
+   "duplicate-events",
+   "lost-reply",
+   "broker-outage"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 1.261,
+  "pending": 0,
+  "worker_starts": 91,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 31,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 26.42,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180304-503d1f/15-duplicate-events-then-broker-outage-then-lost-reply",
+  "faults": [
+   "duplicate-events",
+   "broker-outage",
+   "lost-reply"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 1.261,
+  "pending": 0,
+  "worker_starts": 76,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 16,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 27.42,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180318-925cf3/00-baseline",
+  "faults": [],
+  "mitigations": [
+   "deadline",
+   "retry",
+   "idempotency",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.22,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180318-925cf3/01-lost-reply",
+  "faults": [
+   "lost-reply"
+  ],
+  "mitigations": [
+   "deadline",
+   "retry",
+   "idempotency",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 16,
+  "status": {
+   "completed": 16,
+   "dependency-error": 50
+  },
+  "completed_late": 0,
+  "max_wait": 0.536,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 14,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 14
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 100,
+  "stored_results": 14,
+  "archive_records": 14,
+  "archive_ids": 14,
+  "extra_archive": 0,
+  "missing_archive": 46,
+  "usage_total": 14,
+  "missing_charge": 46,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 4.92,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "matrix-20261217-180318-925cf3/02-broker-outage",
+  "faults": [
+   "broker-outage"
+  ],
+  "mitigations": [
+   "deadline",
+   "retry",
+   "idempotency",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 28.52,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180318-925cf3/03-duplicate-events",
+  "faults": [
+   "duplicate-events"
+  ],
+  "mitigations": [
+   "deadline",
+   "retry",
+   "idempotency",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.22,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180318-925cf3/04-lost-reply-then-broker-outage",
+  "faults": [
+   "lost-reply",
+   "broker-outage"
+  ],
+  "mitigations": [
+   "deadline",
+   "retry",
+   "idempotency",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 16,
+  "status": {
+   "completed": 16,
+   "dependency-error": 50
+  },
+  "completed_late": 0,
+  "max_wait": 0.536,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 14,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 14
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 100,
+  "stored_results": 14,
+  "archive_records": 14,
+  "archive_ids": 14,
+  "extra_archive": 0,
+  "missing_archive": 46,
+  "usage_total": 14,
+  "missing_charge": 46,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 4.92,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "matrix-20261217-180318-925cf3/05-lost-reply-then-duplicate-events",
+  "faults": [
+   "lost-reply",
+   "duplicate-events"
+  ],
+  "mitigations": [
+   "deadline",
+   "retry",
+   "idempotency",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 16,
+  "status": {
+   "completed": 16,
+   "dependency-error": 50
+  },
+  "completed_late": 0,
+  "max_wait": 0.536,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 14,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 14
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 100,
+  "stored_results": 14,
+  "archive_records": 14,
+  "archive_ids": 14,
+  "extra_archive": 0,
+  "missing_archive": 46,
+  "usage_total": 14,
+  "missing_charge": 46,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 4.92,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "matrix-20261217-180318-925cf3/06-broker-outage-then-lost-reply",
+  "faults": [
+   "broker-outage",
+   "lost-reply"
+  ],
+  "mitigations": [
+   "deadline",
+   "retry",
+   "idempotency",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 32,
+  "status": {
+   "completed": 32,
+   "dependency-error": 34
+  },
+  "completed_late": 0,
+  "max_wait": 0.536,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 29,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 29
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 68,
+  "stored_results": 29,
+  "archive_records": 29,
+  "archive_ids": 29,
+  "extra_archive": 0,
+  "missing_archive": 31,
+  "usage_total": 29,
+  "missing_charge": 31,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 26.12,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "matrix-20261217-180318-925cf3/07-broker-outage-then-duplicate-events",
+  "faults": [
+   "broker-outage",
+   "duplicate-events"
+  ],
+  "mitigations": [
+   "deadline",
+   "retry",
+   "idempotency",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 28.52,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180318-925cf3/08-duplicate-events-then-lost-reply",
+  "faults": [
+   "duplicate-events",
+   "lost-reply"
+  ],
+  "mitigations": [
+   "deadline",
+   "retry",
+   "idempotency",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 32,
+  "status": {
+   "completed": 32,
+   "dependency-error": 34
+  },
+  "completed_late": 0,
+  "max_wait": 0.536,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 29,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 29
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 68,
+  "stored_results": 29,
+  "archive_records": 29,
+  "archive_ids": 29,
+  "extra_archive": 0,
+  "missing_archive": 31,
+  "usage_total": 29,
+  "missing_charge": 31,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 9.92,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "matrix-20261217-180318-925cf3/09-duplicate-events-then-broker-outage",
+  "faults": [
+   "duplicate-events",
+   "broker-outage"
+  ],
+  "mitigations": [
+   "deadline",
+   "retry",
+   "idempotency",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 27.42,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180318-925cf3/10-lost-reply-then-broker-outage-then-duplicate-events",
+  "faults": [
+   "lost-reply",
+   "broker-outage",
+   "duplicate-events"
+  ],
+  "mitigations": [
+   "deadline",
+   "retry",
+   "idempotency",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 16,
+  "status": {
+   "completed": 16,
+   "dependency-error": 50
+  },
+  "completed_late": 0,
+  "max_wait": 0.536,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 14,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 14
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 100,
+  "stored_results": 14,
+  "archive_records": 14,
+  "archive_ids": 14,
+  "extra_archive": 0,
+  "missing_archive": 46,
+  "usage_total": 14,
+  "missing_charge": 46,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 4.92,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "matrix-20261217-180318-925cf3/11-lost-reply-then-duplicate-events-then-broker-outage",
+  "faults": [
+   "lost-reply",
+   "duplicate-events",
+   "broker-outage"
+  ],
+  "mitigations": [
+   "deadline",
+   "retry",
+   "idempotency",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 16,
+  "status": {
+   "completed": 16,
+   "dependency-error": 50
+  },
+  "completed_late": 0,
+  "max_wait": 0.536,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 14,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 14
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 100,
+  "stored_results": 14,
+  "archive_records": 14,
+  "archive_ids": 14,
+  "extra_archive": 0,
+  "missing_archive": 46,
+  "usage_total": 14,
+  "missing_charge": 46,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 4.92,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "matrix-20261217-180318-925cf3/12-broker-outage-then-lost-reply-then-duplicate-events",
+  "faults": [
+   "broker-outage",
+   "lost-reply",
+   "duplicate-events"
+  ],
+  "mitigations": [
+   "deadline",
+   "retry",
+   "idempotency",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 32,
+  "status": {
+   "completed": 32,
+   "dependency-error": 34
+  },
+  "completed_late": 0,
+  "max_wait": 0.536,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 29,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 29
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 68,
+  "stored_results": 29,
+  "archive_records": 29,
+  "archive_ids": 29,
+  "extra_archive": 0,
+  "missing_archive": 31,
+  "usage_total": 29,
+  "missing_charge": 31,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 26.12,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "matrix-20261217-180318-925cf3/13-broker-outage-then-duplicate-events-then-lost-reply",
+  "faults": [
+   "broker-outage",
+   "duplicate-events",
+   "lost-reply"
+  ],
+  "mitigations": [
+   "deadline",
+   "retry",
+   "idempotency",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 49,
+  "status": {
+   "completed": 49,
+   "dependency-error": 17
+  },
+  "completed_late": 0,
+  "max_wait": 0.536,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 44,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 44
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 34,
+  "stored_results": 44,
+  "archive_records": 44,
+  "archive_ids": 44,
+  "extra_archive": 0,
+  "missing_archive": 16,
+  "usage_total": 44,
+  "missing_charge": 16,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 27.32,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "matrix-20261217-180318-925cf3/14-duplicate-events-then-lost-reply-then-broker-outage",
+  "faults": [
+   "duplicate-events",
+   "lost-reply",
+   "broker-outage"
+  ],
+  "mitigations": [
+   "deadline",
+   "retry",
+   "idempotency",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 32,
+  "status": {
+   "completed": 32,
+   "dependency-error": 34
+  },
+  "completed_late": 0,
+  "max_wait": 0.536,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 29,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 29
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 68,
+  "stored_results": 29,
+  "archive_records": 29,
+  "archive_ids": 29,
+  "extra_archive": 0,
+  "missing_archive": 31,
+  "usage_total": 29,
+  "missing_charge": 31,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 9.92,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "matrix-20261217-180318-925cf3/15-duplicate-events-then-broker-outage-then-lost-reply",
+  "faults": [
+   "duplicate-events",
+   "broker-outage",
+   "lost-reply"
+  ],
+  "mitigations": [
+   "deadline",
+   "retry",
+   "idempotency",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 49,
+  "status": {
+   "completed": 49,
+   "dependency-error": 17
+  },
+  "completed_late": 0,
+  "max_wait": 0.536,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 44,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 44
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 34,
+  "stored_results": 44,
+  "archive_records": 44,
+  "archive_ids": 44,
+  "extra_archive": 0,
+  "missing_archive": 16,
+  "usage_total": 44,
+  "missing_charge": 16,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 26.22,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "matrix-20261217-180327-23a99d/00-baseline",
+  "faults": [],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "attempt-timeout",
+   "retry"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.22,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180327-23a99d/01-lost-reply",
+  "faults": [
+   "lost-reply"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "attempt-timeout",
+   "retry"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 1.261,
+  "pending": 0,
+  "worker_starts": 106,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 46,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.62,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180327-23a99d/02-broker-outage",
+  "faults": [
+   "broker-outage"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "attempt-timeout",
+   "retry"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 28.52,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180327-23a99d/03-duplicate-events",
+  "faults": [
+   "duplicate-events"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "attempt-timeout",
+   "retry"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.22,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180327-23a99d/04-lost-reply-then-broker-outage",
+  "faults": [
+   "lost-reply",
+   "broker-outage"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "attempt-timeout",
+   "retry"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 1.261,
+  "pending": 0,
+  "worker_starts": 106,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 46,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 27.52,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180327-23a99d/05-lost-reply-then-duplicate-events",
+  "faults": [
+   "lost-reply",
+   "duplicate-events"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "attempt-timeout",
+   "retry"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 1.261,
+  "pending": 0,
+  "worker_starts": 106,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 46,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.62,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180327-23a99d/06-broker-outage-then-lost-reply",
+  "faults": [
+   "broker-outage",
+   "lost-reply"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "attempt-timeout",
+   "retry"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 1.261,
+  "pending": 0,
+  "worker_starts": 91,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 31,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 28.52,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180327-23a99d/07-broker-outage-then-duplicate-events",
+  "faults": [
+   "broker-outage",
+   "duplicate-events"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "attempt-timeout",
+   "retry"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 28.52,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180327-23a99d/08-duplicate-events-then-lost-reply",
+  "faults": [
+   "duplicate-events",
+   "lost-reply"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "attempt-timeout",
+   "retry"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 1.261,
+  "pending": 0,
+  "worker_starts": 91,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 31,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.62,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180327-23a99d/09-duplicate-events-then-broker-outage",
+  "faults": [
+   "duplicate-events",
+   "broker-outage"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "attempt-timeout",
+   "retry"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 27.42,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180327-23a99d/10-lost-reply-then-broker-outage-then-duplicate-events",
+  "faults": [
+   "lost-reply",
+   "broker-outage",
+   "duplicate-events"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "attempt-timeout",
+   "retry"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 1.261,
+  "pending": 0,
+  "worker_starts": 106,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 46,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 27.52,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180327-23a99d/11-lost-reply-then-duplicate-events-then-broker-outage",
+  "faults": [
+   "lost-reply",
+   "duplicate-events",
+   "broker-outage"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "attempt-timeout",
+   "retry"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 1.261,
+  "pending": 0,
+  "worker_starts": 106,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 46,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 26.42,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180327-23a99d/12-broker-outage-then-lost-reply-then-duplicate-events",
+  "faults": [
+   "broker-outage",
+   "lost-reply",
+   "duplicate-events"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "attempt-timeout",
+   "retry"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 1.261,
+  "pending": 0,
+  "worker_starts": 91,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 31,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 28.52,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180327-23a99d/13-broker-outage-then-duplicate-events-then-lost-reply",
+  "faults": [
+   "broker-outage",
+   "duplicate-events",
+   "lost-reply"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "attempt-timeout",
+   "retry"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 1.261,
+  "pending": 0,
+  "worker_starts": 76,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 16,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 28.52,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180327-23a99d/14-duplicate-events-then-lost-reply-then-broker-outage",
+  "faults": [
+   "duplicate-events",
+   "lost-reply",
+   "broker-outage"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "attempt-timeout",
+   "retry"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 1.261,
+  "pending": 0,
+  "worker_starts": 91,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 31,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 26.42,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180327-23a99d/15-duplicate-events-then-broker-outage-then-lost-reply",
+  "faults": [
+   "duplicate-events",
+   "broker-outage",
+   "lost-reply"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "attempt-timeout",
+   "retry"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 1.261,
+  "pending": 0,
+  "worker_starts": 76,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 16,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 27.42,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180511-cc2f41/00-baseline",
+  "faults": [],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.22,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180511-cc2f41/01-lost-reply",
+  "faults": [
+   "lost-reply"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 1.261,
+  "pending": 0,
+  "worker_starts": 106,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 46,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.62,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180511-cc2f41/02-broker-outage",
+  "faults": [
+   "broker-outage"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 28.52,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180511-cc2f41/03-duplicate-events",
+  "faults": [
+   "duplicate-events"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.22,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180511-cc2f41/04-lost-reply-then-broker-outage",
+  "faults": [
+   "lost-reply",
+   "broker-outage"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 1.261,
+  "pending": 0,
+  "worker_starts": 106,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 46,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 27.52,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180511-cc2f41/05-lost-reply-then-duplicate-events",
+  "faults": [
+   "lost-reply",
+   "duplicate-events"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 1.261,
+  "pending": 0,
+  "worker_starts": 106,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 46,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.62,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180511-cc2f41/06-broker-outage-then-lost-reply",
+  "faults": [
+   "broker-outage",
+   "lost-reply"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 1.261,
+  "pending": 0,
+  "worker_starts": 91,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 31,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 28.52,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180511-cc2f41/07-broker-outage-then-duplicate-events",
+  "faults": [
+   "broker-outage",
+   "duplicate-events"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 28.52,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180511-cc2f41/08-duplicate-events-then-lost-reply",
+  "faults": [
+   "duplicate-events",
+   "lost-reply"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 1.261,
+  "pending": 0,
+  "worker_starts": 91,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 31,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.62,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180511-cc2f41/09-duplicate-events-then-broker-outage",
+  "faults": [
+   "duplicate-events",
+   "broker-outage"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 27.42,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180511-cc2f41/10-lost-reply-then-broker-outage-then-duplicate-events",
+  "faults": [
+   "lost-reply",
+   "broker-outage",
+   "duplicate-events"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 1.261,
+  "pending": 0,
+  "worker_starts": 106,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 46,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 27.52,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180511-cc2f41/11-lost-reply-then-duplicate-events-then-broker-outage",
+  "faults": [
+   "lost-reply",
+   "duplicate-events",
+   "broker-outage"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 1.261,
+  "pending": 0,
+  "worker_starts": 106,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 46,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 26.42,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180511-cc2f41/12-broker-outage-then-lost-reply-then-duplicate-events",
+  "faults": [
+   "broker-outage",
+   "lost-reply",
+   "duplicate-events"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 1.261,
+  "pending": 0,
+  "worker_starts": 91,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 31,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 28.52,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180511-cc2f41/13-broker-outage-then-duplicate-events-then-lost-reply",
+  "faults": [
+   "broker-outage",
+   "duplicate-events",
+   "lost-reply"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 1.261,
+  "pending": 0,
+  "worker_starts": 76,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 16,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 28.52,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180511-cc2f41/14-duplicate-events-then-lost-reply-then-broker-outage",
+  "faults": [
+   "duplicate-events",
+   "lost-reply",
+   "broker-outage"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 1.261,
+  "pending": 0,
+  "worker_starts": 91,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 31,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 26.42,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "matrix-20261217-180511-cc2f41/15-duplicate-events-then-broker-outage-then-lost-reply",
+  "faults": [
+   "duplicate-events",
+   "broker-outage",
+   "lost-reply"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 1.261,
+  "pending": 0,
+  "worker_starts": 76,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 16,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 27.42,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "run-20261217-180341-37d794",
+  "faults": [],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.22,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "run-20261217-180341-65a165",
+  "faults": [],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.22,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "run-20261217-180342-843a95",
+  "faults": [],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.22,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "run-20261217-180342-86ad83",
+  "faults": [],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 0,
+  "status": {
+   "dependency-error": 51,
+   "overloaded": 15
+  },
+  "completed_late": 0,
+  "max_wait": 0.0,
+  "pending": 0,
+  "worker_starts": 137,
+  "repeat_ids": 6,
+  "tx_ok_ids": 0,
+  "partial_effects": 0,
+  "tx_states": {
+   "refused": 137
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 120,
+  "stored_results": 0,
+  "archive_records": 0,
+  "archive_ids": 0,
+  "extra_archive": 0,
+  "missing_archive": 60,
+  "usage_total": 0,
+  "missing_charge": 60,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 0.0,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": false,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "run-20261217-180343-63b84c",
+  "faults": [],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.22,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "run-20261217-180343-ebced5",
+  "faults": [],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.22,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "run-20261217-180344-9e8717",
+  "faults": [],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.22,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "run-20261217-180344-fe2000",
+  "faults": [
+   "storage-loss"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 39,
+  "status": {
+   "completed": 39,
+   "overloaded": 3,
+   "dependency-error": 24
+  },
+  "completed_late": 0,
+  "max_wait": 0.536,
+  "pending": 0,
+  "worker_starts": 99,
+  "repeat_ids": 6,
+  "tx_ok_ids": 36,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 36,
+   "blocked": 63
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 48,
+  "stored_results": 36,
+  "archive_records": 36,
+  "archive_ids": 36,
+  "extra_archive": 0,
+  "missing_archive": 24,
+  "usage_total": 36,
+  "missing_charge": 24,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.22,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "run-20261217-180345-0f4ca5",
+  "faults": [
+   "storage-loss"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 0,
+  "status": {
+   "dependency-error": 51,
+   "overloaded": 15
+  },
+  "completed_late": 0,
+  "max_wait": 0.0,
+  "pending": 0,
+  "worker_starts": 137,
+  "repeat_ids": 6,
+  "tx_ok_ids": 0,
+  "partial_effects": 0,
+  "tx_states": {
+   "refused": 137
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 120,
+  "stored_results": 0,
+  "archive_records": 0,
+  "archive_ids": 0,
+  "extra_archive": 0,
+  "missing_archive": 60,
+  "usage_total": 0,
+  "missing_charge": 60,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 0.0,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "run-20261217-180345-ef2132",
+  "faults": [
+   "storage-loss"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.22,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "run-20261217-180346-8ff634",
+  "faults": [
+   "storage-loss"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 39,
+  "status": {
+   "completed": 39,
+   "overloaded": 3,
+   "dependency-error": 24
+  },
+  "completed_late": 0,
+  "max_wait": 0.536,
+  "pending": 0,
+  "worker_starts": 99,
+  "repeat_ids": 6,
+  "tx_ok_ids": 36,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 36,
+   "blocked": 63
+  },
+  "write_unacked": 22,
+  "read_mismatch": 0,
+  "workflow_failed": 22,
+  "retries": 48,
+  "stored_results": 36,
+  "archive_records": 36,
+  "archive_ids": 36,
+  "extra_archive": 0,
+  "missing_archive": 24,
+  "usage_total": 36,
+  "missing_charge": 24,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.22,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "run-20261217-180346-d75285",
+  "faults": [
+   "storage-loss"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 39,
+  "status": {
+   "completed": 39,
+   "overloaded": 3,
+   "dependency-error": 24
+  },
+  "completed_late": 0,
+  "max_wait": 0.536,
+  "pending": 0,
+  "worker_starts": 99,
+  "repeat_ids": 6,
+  "tx_ok_ids": 36,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 36,
+   "blocked": 63
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 48,
+  "stored_results": 36,
+  "archive_records": 36,
+  "archive_ids": 36,
+  "extra_archive": 0,
+  "missing_archive": 24,
+  "usage_total": 36,
+  "missing_charge": 24,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.22,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "run-20261217-180347-88e3ee",
+  "faults": [
+   "storage-loss"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 39,
+  "status": {
+   "completed": 39,
+   "overloaded": 3,
+   "dependency-error": 24
+  },
+  "completed_late": 0,
+  "max_wait": 0.536,
+  "pending": 0,
+  "worker_starts": 99,
+  "repeat_ids": 6,
+  "tx_ok_ids": 36,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 36,
+   "blocked": 63
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 48,
+  "stored_results": 36,
+  "archive_records": 36,
+  "archive_ids": 36,
+  "extra_archive": 0,
+  "missing_archive": 24,
+  "usage_total": 36,
+  "missing_charge": 24,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.22,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "run-20261217-180347-abeb24",
+  "faults": [
+   "storage-loss"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 39,
+  "status": {
+   "completed": 39,
+   "overloaded": 3,
+   "dependency-error": 24
+  },
+  "completed_late": 0,
+  "max_wait": 0.536,
+  "pending": 0,
+  "worker_starts": 99,
+  "repeat_ids": 6,
+  "tx_ok_ids": 36,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 36,
+   "blocked": 63
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 48,
+  "stored_results": 36,
+  "archive_records": 36,
+  "archive_ids": 36,
+  "extra_archive": 0,
+  "missing_archive": 24,
+  "usage_total": 36,
+  "missing_charge": 24,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.22,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "run-20261217-180348-000684",
+  "faults": [
+   "storage-loss"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 38,
+  "status": {
+   "completed": 38,
+   "dependency-error": 24,
+   "overloaded": 4
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 100,
+  "repeat_ids": 6,
+  "tx_ok_ids": 35,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 35,
+   "blocked": 65
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 50,
+  "stored_results": 35,
+  "archive_records": 35,
+  "archive_ids": 35,
+  "extra_archive": 0,
+  "missing_archive": 25,
+  "usage_total": 35,
+  "missing_charge": 25,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 17.52,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "run-20261217-180348-95bad5",
+  "faults": [
+   "storage-loss"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.22,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "run-20261217-180349-04d96f",
+  "faults": [
+   "storage-loss"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 39,
+  "status": {
+   "completed": 39,
+   "overloaded": 3,
+   "dependency-error": 24
+  },
+  "completed_late": 0,
+  "max_wait": 0.536,
+  "pending": 0,
+  "worker_starts": 99,
+  "repeat_ids": 6,
+  "tx_ok_ids": 36,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 36,
+   "blocked": 63
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 48,
+  "stored_results": 36,
+  "archive_records": 36,
+  "archive_ids": 36,
+  "extra_archive": 0,
+  "missing_archive": 24,
+  "usage_total": 36,
+  "missing_charge": 24,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.22,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "run-20261217-180349-9b8f26",
+  "faults": [
+   "storage-loss"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 39,
+  "status": {
+   "completed": 39,
+   "overloaded": 3,
+   "dependency-error": 24
+  },
+  "completed_late": 0,
+  "max_wait": 0.536,
+  "pending": 0,
+  "worker_starts": 99,
+  "repeat_ids": 6,
+  "tx_ok_ids": 36,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 36,
+   "blocked": 63
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 48,
+  "stored_results": 36,
+  "archive_records": 36,
+  "archive_ids": 36,
+  "extra_archive": 0,
+  "missing_archive": 24,
+  "usage_total": 36,
+  "missing_charge": 24,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.22,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "run-20261217-180349-cda91b",
+  "faults": [
+   "storage-loss"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 39,
+  "status": {
+   "completed": 39,
+   "overloaded": 3,
+   "dependency-error": 24
+  },
+  "completed_late": 0,
+  "max_wait": 0.536,
+  "pending": 0,
+  "worker_starts": 99,
+  "repeat_ids": 6,
+  "tx_ok_ids": 36,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 36,
+   "owner unavailable": 33,
+   "blocked": 30
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 48,
+  "stored_results": 36,
+  "archive_records": 36,
+  "archive_ids": 36,
+  "extra_archive": 0,
+  "missing_archive": 24,
+  "usage_total": 36,
+  "missing_charge": 24,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.22,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "run-20261217-180350-a1a37b",
+  "faults": [
+   "storage-loss"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 39,
+  "status": {
+   "completed": 39,
+   "overloaded": 3,
+   "dependency-error": 24
+  },
+  "completed_late": 0,
+  "max_wait": 0.536,
+  "pending": 0,
+  "worker_starts": 99,
+  "repeat_ids": 6,
+  "tx_ok_ids": 36,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 36,
+   "blocked": 63
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 48,
+  "stored_results": 36,
+  "archive_records": 36,
+  "archive_ids": 36,
+  "extra_archive": 0,
+  "missing_archive": 24,
+  "usage_total": 36,
+  "missing_charge": 24,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.22,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "run-20261217-180350-b006da",
+  "faults": [
+   "storage-loss"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 39,
+  "status": {
+   "completed": 39,
+   "overloaded": 3,
+   "dependency-error": 24
+  },
+  "completed_late": 0,
+  "max_wait": 0.536,
+  "pending": 0,
+  "worker_starts": 99,
+  "repeat_ids": 6,
+  "tx_ok_ids": 36,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 36,
+   "blocked": 63
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 48,
+  "stored_results": 36,
+  "archive_records": 36,
+  "archive_ids": 36,
+  "extra_archive": 0,
+  "missing_archive": 24,
+  "usage_total": 36,
+  "missing_charge": 24,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.22,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "run-20261217-180351-943b41",
+  "faults": [
+   "storage-loss"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 39,
+  "status": {
+   "completed": 39,
+   "overloaded": 3,
+   "dependency-error": 24
+  },
+  "completed_late": 0,
+  "max_wait": 0.536,
+  "pending": 0,
+  "worker_starts": 99,
+  "repeat_ids": 6,
+  "tx_ok_ids": 36,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 36,
+   "blocked": 63
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 48,
+  "stored_results": 36,
+  "archive_records": 36,
+  "archive_ids": 36,
+  "extra_archive": 0,
+  "missing_archive": 24,
+  "usage_total": 36,
+  "missing_charge": 24,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.22,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "run-20261217-180351-c2b2ff",
+  "faults": [
+   "storage-loss"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 39,
+  "status": {
+   "completed": 39,
+   "overloaded": 3,
+   "dependency-error": 24
+  },
+  "completed_late": 0,
+  "max_wait": 0.536,
+  "pending": 0,
+  "worker_starts": 99,
+  "repeat_ids": 6,
+  "tx_ok_ids": 36,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 36,
+   "blocked": 63
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 48,
+  "stored_results": 36,
+  "archive_records": 36,
+  "archive_ids": 36,
+  "extra_archive": 0,
+  "missing_archive": 24,
+  "usage_total": 36,
+  "missing_charge": 24,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.22,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "run-20261217-180352-9b3631",
+  "faults": [
+   "network-split"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 39,
+  "status": {
+   "completed": 39,
+   "overloaded": 3,
+   "dependency-error": 24
+  },
+  "completed_late": 0,
+  "max_wait": 0.536,
+  "pending": 0,
+  "worker_starts": 99,
+  "repeat_ids": 6,
+  "tx_ok_ids": 36,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 36,
+   "blocked": 63
+  },
+  "write_unacked": 0,
+  "read_mismatch": 36,
+  "workflow_failed": 0,
+  "retries": 48,
+  "stored_results": 36,
+  "archive_records": 36,
+  "archive_ids": 36,
+  "extra_archive": 0,
+  "missing_archive": 24,
+  "usage_total": 36,
+  "missing_charge": 24,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.22,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "run-20261217-180352-d0f6e2",
+  "faults": [
+   "network-split"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 39,
+  "status": {
+   "completed": 39,
+   "overloaded": 3,
+   "dependency-error": 24
+  },
+  "completed_late": 0,
+  "max_wait": 0.536,
+  "pending": 0,
+  "worker_starts": 99,
+  "repeat_ids": 6,
+  "tx_ok_ids": 36,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 36,
+   "blocked": 63
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 48,
+  "stored_results": 36,
+  "archive_records": 36,
+  "archive_ids": 36,
+  "extra_archive": 0,
+  "missing_archive": 24,
+  "usage_total": 36,
+  "missing_charge": 24,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.22,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "run-20261217-180353-d78e95",
+  "faults": [
+   "network-split"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 39,
+  "status": {
+   "completed": 39,
+   "overloaded": 3,
+   "dependency-error": 24
+  },
+  "completed_late": 0,
+  "max_wait": 0.536,
+  "pending": 0,
+  "worker_starts": 99,
+  "repeat_ids": 6,
+  "tx_ok_ids": 36,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 36,
+   "blocked": 63
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 48,
+  "stored_results": 36,
+  "archive_records": 36,
+  "archive_ids": 36,
+  "extra_archive": 0,
+  "missing_archive": 24,
+  "usage_total": 36,
+  "missing_charge": 24,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.22,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "run-20261217-180354-96ebda",
+  "faults": [],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 0,
+  "archive_ids": 0,
+  "extra_archive": 0,
+  "missing_archive": 60,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.22,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": false,
+   "usage": true,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "run-20261217-180354-c7a783",
+  "faults": [],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.22,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "run-20261217-180355-bfabe3",
+  "faults": [],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 64,
+  "status": {
+   "completed": 64,
+   "timed-out": 2
+  },
+  "completed_late": 0,
+  "max_wait": 7.841,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 58,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 58
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 58,
+  "archive_records": 58,
+  "archive_ids": 58,
+  "extra_archive": 0,
+  "missing_archive": 2,
+  "usage_total": 58,
+  "missing_charge": 2,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 26.62,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "run-20261217-180355-e80306",
+  "faults": [
+   "broker-outage"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 28.52,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "run-20261217-180356-332f59",
+  "faults": [
+   "broker-outage"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 14,
+  "status": {
+   "completed": 14,
+   "timed-out": 52
+  },
+  "completed_late": 0,
+  "max_wait": 7.119,
+  "pending": 0,
+  "worker_starts": 15,
+  "repeat_ids": 6,
+  "tx_ok_ids": 13,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 13
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 13,
+  "archive_records": 13,
+  "archive_ids": 13,
+  "extra_archive": 0,
+  "missing_archive": 47,
+  "usage_total": 13,
+  "missing_charge": 47,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 26.92,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "run-20261217-180358-00a52a",
+  "faults": [
+   "surge"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 156,
+  "fresh_within_8s": 156,
+  "status": {
+   "completed": 156
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 150,
+  "repeat_ids": 6,
+  "tx_ok_ids": 150,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 150
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 150,
+  "archive_records": 150,
+  "archive_ids": 150,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 150,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.42,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": true,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "run-20261217-180359-00ace8",
+  "faults": [
+   "broker-outage"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 14,
+  "archive_ids": 14,
+  "extra_archive": 0,
+  "missing_archive": 46,
+  "usage_total": 14,
+  "missing_charge": 46,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 4.82,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "run-20261217-180359-c8990e",
+  "faults": [
+   "surge"
+  ],
+  "mitigations": [],
+  "offered": 156,
+  "fresh_within_8s": 152,
+  "status": {
+   "completed": 152,
+   "overloaded": 4
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 152,
+  "repeat_ids": 6,
+  "tx_ok_ids": 147,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 152
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 147,
+  "archive_records": 152,
+  "archive_ids": 147,
+  "extra_archive": 0,
+  "missing_archive": 3,
+  "usage_total": 152,
+  "missing_charge": 3,
+  "double_charge": 5,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.32,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "run-20261217-180400-a4a12a",
+  "faults": [
+   "duplicate-events"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 106,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 106,
+  "missing_charge": 0,
+  "double_charge": 46,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.22,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "run-20261217-180401-55aab2",
+  "faults": [
+   "duplicate-events"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.22,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "run-20261217-180401-e59b9f",
+  "faults": [
+   "lost-reply"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 16,
+  "status": {
+   "completed": 16,
+   "dependency-error": 50
+  },
+  "completed_late": 0,
+  "max_wait": 0.536,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 14,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 14
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 14,
+  "archive_records": 14,
+  "archive_ids": 14,
+  "extra_archive": 0,
+  "missing_archive": 46,
+  "usage_total": 14,
+  "missing_charge": 46,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 4.92,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "run-20261217-180402-23b838",
+  "faults": [],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.22,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "run-20261217-180402-7065ca",
+  "faults": [],
+  "mitigations": [
+   "deadline",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 66,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 66
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.22,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": false,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "run-20261217-180403-03f235",
+  "faults": [
+   "duplicate-events"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.22,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "run-20261217-180403-41b670",
+  "faults": [],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.22,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "run-20261217-180404-07b623",
+  "faults": [
+   "consumer-loss"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 28.42,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "run-20261217-180404-ed524c",
+  "faults": [
+   "consumer-loss"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 46,
+  "archive_ids": 46,
+  "extra_archive": 0,
+  "missing_archive": 14,
+  "usage_total": 46,
+  "missing_charge": 14,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 28.42,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "run-20261217-180405-5217f9",
+  "faults": [
+   "consumer-loss"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.539,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 28.42,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "run-20261217-180416-98c31a",
+  "faults": [],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.559,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.05,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "run-20261217-180417-96269e",
+  "faults": [
+   "duplicate-events"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.559,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.05,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "run-20261217-180417-a555b9",
+  "faults": [
+   "broker-outage"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 0.559,
+  "pending": 0,
+  "worker_starts": 60,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 0,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.05,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "run-20261217-180525-9693a5",
+  "faults": [
+   "storage-loss",
+   "lost-reply"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 39,
+  "status": {
+   "completed": 39,
+   "overloaded": 4,
+   "dependency-error": 23
+  },
+  "completed_late": 0,
+  "max_wait": 1.328,
+  "pending": 0,
+  "worker_starts": 111,
+  "repeat_ids": 6,
+  "tx_ok_ids": 36,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 36,
+   "blocked": 45
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 67,
+  "stored_results": 36,
+  "archive_records": 36,
+  "archive_ids": 36,
+  "extra_archive": 0,
+  "missing_archive": 24,
+  "usage_total": 36,
+  "missing_charge": 24,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.62,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "run-20261217-180525-ad31e5",
+  "faults": [
+   "storage-loss",
+   "lost-reply"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 1.261,
+  "pending": 0,
+  "worker_starts": 91,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 31,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.62,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "tuning/three-runners-lost-reply",
+  "faults": [
+   "lost-reply"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 66,
+  "status": {
+   "completed": 66
+  },
+  "completed_late": 0,
+  "max_wait": 1.261,
+  "pending": 0,
+  "worker_starts": 106,
+  "repeat_ids": 6,
+  "tx_ok_ids": 60,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 60
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 46,
+  "stored_results": 60,
+  "archive_records": 60,
+  "archive_ids": 60,
+  "extra_archive": 0,
+  "missing_archive": 0,
+  "usage_total": 60,
+  "missing_charge": 0,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.62,
+  "late_settle": 0,
+  "checks": {
+   "responses": true,
+   "starts": true,
+   "transaction": true,
+   "stored": true,
+   "archive": true,
+   "usage": true,
+   "settled": true
+  },
+  "pass": true
+ },
+ {
+  "run": "tuning/two-runners-four-attempts-lost-reply",
+  "faults": [
+   "lost-reply"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 63,
+  "status": {
+   "completed": 63,
+   "overloaded": 3
+  },
+  "completed_late": 0,
+  "max_wait": 1.438,
+  "pending": 0,
+  "worker_starts": 97,
+  "repeat_ids": 6,
+  "tx_ok_ids": 58,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 58
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 54,
+  "stored_results": 58,
+  "archive_records": 58,
+  "archive_ids": 58,
+  "extra_archive": 0,
+  "missing_archive": 2,
+  "usage_total": 58,
+  "missing_charge": 2,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.62,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ },
+ {
+  "run": "tuning/two-runners-lost-reply",
+  "faults": [
+   "lost-reply"
+  ],
+  "mitigations": [
+   "deadline",
+   "idempotency",
+   "retry",
+   "attempt-timeout"
+  ],
+  "offered": 66,
+  "fresh_within_8s": 64,
+  "status": {
+   "completed": 64,
+   "overloaded": 2
+  },
+  "completed_late": 0,
+  "max_wait": 1.261,
+  "pending": 0,
+  "worker_starts": 97,
+  "repeat_ids": 6,
+  "tx_ok_ids": 58,
+  "partial_effects": 0,
+  "tx_states": {
+   "committed": 58
+  },
+  "write_unacked": 0,
+  "read_mismatch": 0,
+  "workflow_failed": 0,
+  "retries": 50,
+  "stored_results": 58,
+  "archive_records": 58,
+  "archive_ids": 58,
+  "extra_archive": 0,
+  "missing_archive": 2,
+  "usage_total": 58,
+  "missing_charge": 2,
+  "double_charge": 0,
+  "outbox_pending": 0,
+  "reader_lag": 0,
+  "last_settle": 20.62,
+  "late_settle": 0,
+  "checks": {
+   "responses": false,
+   "starts": true,
+   "transaction": false,
+   "stored": false,
+   "archive": false,
+   "usage": false,
+   "settled": true
+  },
+  "pass": false
+ }
+]
