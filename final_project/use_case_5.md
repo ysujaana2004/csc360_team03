@@ -240,4 +240,4 @@ Use case 5 was my part of the group project. The evidence is in [`submission_evi
 
 Sources: the course `final_project/README.md`, `use_cases/use_case_5.md`, `LAB_REFERENCE.md`, `TERMINOLOGY.md`, `REAL_AI_SERVICES.md` and `FINAL_EXAM.md`; the resilience study guide (Retries and Idempotency, Is Retrying Safe?, Temporal decoupling, Transactional outbox, Delivery guarantees, Consumer-managed inbox, Message replay, Timeouts); the messaging and streaming outline (State, Stream-Table Duality); and the Week 6 storage material on two-phase commit and sagas.
 
-AI use: I used an AI assistant (Claude Code) to run the lab commands, write the `check5.py` analysis script, and draft this report from the saved results.
+AI use: I used an AI assistant to understand how to run the lab commands and help write the `check5.py` analysis script and the report.
