@@ -1,0 +1,8 @@
+Commands the lab refused. No evidence folder is created for a refused command.
+Run from the course repository root at commit 288d483034b9897e85aae54a9855254b2939a715.
+
+$ python final_project/distributed_ai_lab.py run --use-case 5 --duration 60s --recover-at 25s --event-use archive --event-use usage --messaging-streaming QUEUE --messaging-use events --atomic-commit TWO_PC --runners 3 --mitigation deadline --mitigation idempotency --mitigation retry --mitigation attempt-timeout --deadline 8s --attempt-timeout 2s --max-attempts 3 --backoff exponential --jitter on --outbox on --inbox on
+Lab: QUEUE shares work for one event activity. Select one --event-use, or use STREAM for independent readers.
+
+$ python final_project/distributed_ai_lab.py run --use-case 5 --duration 60s --recover-at 25s --event-use archive --event-use usage --messaging-streaming DIRECT --messaging-use events --atomic-commit TWO_PC --runners 3 --mitigation deadline --mitigation idempotency --mitigation retry --mitigation attempt-timeout --deadline 8s --attempt-timeout 2s --max-attempts 3 --backoff exponential --jitter on --outbox on --inbox on
+Lab: Outbox/replay/compaction need a messaging transport; use QUEUE or STREAM.
