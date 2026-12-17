@@ -1,0 +1,434 @@
+[
+  {
+    "directory": "00-baseline",
+    "exploratory": false,
+    "counts": {
+      "offered": 60,
+      "submitted": 60,
+      "entered_deadline": 60,
+      "entered_queue": 60,
+      "peak_queue:all": 2,
+      "entered_retry": 60,
+      "entered_attempt-timeout": 60,
+      "transport_attempts": 60,
+      "ai_worker_starts": 60,
+      "peak_ai_worker_active": 2,
+      "accepted_submissions": 60,
+      "ai_worker_completions": 60,
+      "owner_n2": 23,
+      "completed": 60,
+      "owner_n1": 14,
+      "owner_n0": 23
+    },
+    "pending_requests": 0,
+    "fault_order": []
+  },
+  {
+    "directory": "01-consumer-loss",
+    "exploratory": false,
+    "counts": {
+      "offered": 60,
+      "submitted": 60,
+      "entered_deadline": 60,
+      "entered_queue": 60,
+      "peak_queue:all": 2,
+      "entered_retry": 60,
+      "entered_attempt-timeout": 60,
+      "transport_attempts": 60,
+      "ai_worker_starts": 60,
+      "peak_ai_worker_active": 2,
+      "accepted_submissions": 60,
+      "ai_worker_completions": 60,
+      "owner_n2": 23,
+      "completed": 60,
+      "owner_n1": 14,
+      "owner_n0": 23
+    },
+    "pending_requests": 0,
+    "fault_order": [
+      "consumer-loss"
+    ]
+  },
+  {
+    "directory": "02-broker-outage",
+    "exploratory": false,
+    "counts": {
+      "offered": 60,
+      "submitted": 60,
+      "entered_deadline": 60,
+      "entered_queue": 60,
+      "peak_queue:all": 2,
+      "entered_retry": 60,
+      "entered_attempt-timeout": 60,
+      "transport_attempts": 60,
+      "ai_worker_starts": 60,
+      "peak_ai_worker_active": 2,
+      "accepted_submissions": 60,
+      "ai_worker_completions": 60,
+      "owner_n2": 23,
+      "completed": 60,
+      "owner_n1": 14,
+      "owner_n0": 23
+    },
+    "pending_requests": 0,
+    "fault_order": [
+      "broker-outage"
+    ]
+  },
+  {
+    "directory": "03-poison-event",
+    "exploratory": false,
+    "counts": {
+      "offered": 60,
+      "submitted": 60,
+      "entered_deadline": 60,
+      "entered_queue": 60,
+      "peak_queue:all": 2,
+      "entered_retry": 60,
+      "entered_attempt-timeout": 60,
+      "transport_attempts": 60,
+      "ai_worker_starts": 60,
+      "peak_ai_worker_active": 2,
+      "accepted_submissions": 60,
+      "ai_worker_completions": 60,
+      "owner_n2": 23,
+      "completed": 60,
+      "owner_n1": 14,
+      "owner_n0": 23
+    },
+    "pending_requests": 0,
+    "fault_order": [
+      "poison-event"
+    ]
+  },
+  {
+    "directory": "04-consumer-loss-then-broker-outage",
+    "exploratory": false,
+    "counts": {
+      "offered": 60,
+      "submitted": 60,
+      "entered_deadline": 60,
+      "entered_queue": 60,
+      "peak_queue:all": 2,
+      "entered_retry": 60,
+      "entered_attempt-timeout": 60,
+      "transport_attempts": 60,
+      "ai_worker_starts": 60,
+      "peak_ai_worker_active": 2,
+      "accepted_submissions": 60,
+      "ai_worker_completions": 60,
+      "owner_n2": 23,
+      "completed": 60,
+      "owner_n1": 14,
+      "owner_n0": 23
+    },
+    "pending_requests": 0,
+    "fault_order": [
+      "consumer-loss",
+      "broker-outage"
+    ]
+  },
+  {
+    "directory": "05-consumer-loss-then-poison-event",
+    "exploratory": false,
+    "counts": {
+      "offered": 60,
+      "submitted": 60,
+      "entered_deadline": 60,
+      "entered_queue": 60,
+      "peak_queue:all": 2,
+      "entered_retry": 60,
+      "entered_attempt-timeout": 60,
+      "transport_attempts": 60,
+      "ai_worker_starts": 60,
+      "peak_ai_worker_active": 2,
+      "accepted_submissions": 60,
+      "ai_worker_completions": 60,
+      "owner_n2": 23,
+      "completed": 60,
+      "owner_n1": 14,
+      "owner_n0": 23
+    },
+    "pending_requests": 0,
+    "fault_order": [
+      "consumer-loss",
+      "poison-event"
+    ]
+  },
+  {
+    "directory": "06-broker-outage-then-consumer-loss",
+    "exploratory": false,
+    "counts": {
+      "offered": 60,
+      "submitted": 60,
+      "entered_deadline": 60,
+      "entered_queue": 60,
+      "peak_queue:all": 2,
+      "entered_retry": 60,
+      "entered_attempt-timeout": 60,
+      "transport_attempts": 60,
+      "ai_worker_starts": 60,
+      "peak_ai_worker_active": 2,
+      "accepted_submissions": 60,
+      "ai_worker_completions": 60,
+      "owner_n2": 23,
+      "completed": 60,
+      "owner_n1": 14,
+      "owner_n0": 23
+    },
+    "pending_requests": 0,
+    "fault_order": [
+      "broker-outage",
+      "consumer-loss"
+    ]
+  },
+  {
+    "directory": "07-broker-outage-then-poison-event",
+    "exploratory": false,
+    "counts": {
+      "offered": 60,
+      "submitted": 60,
+      "entered_deadline": 60,
+      "entered_queue": 60,
+      "peak_queue:all": 2,
+      "entered_retry": 60,
+      "entered_attempt-timeout": 60,
+      "transport_attempts": 60,
+      "ai_worker_starts": 60,
+      "peak_ai_worker_active": 2,
+      "accepted_submissions": 60,
+      "ai_worker_completions": 60,
+      "owner_n2": 23,
+      "completed": 60,
+      "owner_n1": 14,
+      "owner_n0": 23
+    },
+    "pending_requests": 0,
+    "fault_order": [
+      "broker-outage",
+      "poison-event"
+    ]
+  },
+  {
+    "directory": "08-poison-event-then-consumer-loss",
+    "exploratory": false,
+    "counts": {
+      "offered": 60,
+      "submitted": 60,
+      "entered_deadline": 60,
+      "entered_queue": 60,
+      "peak_queue:all": 2,
+      "entered_retry": 60,
+      "entered_attempt-timeout": 60,
+      "transport_attempts": 60,
+      "ai_worker_starts": 60,
+      "peak_ai_worker_active": 2,
+      "accepted_submissions": 60,
+      "ai_worker_completions": 60,
+      "owner_n2": 23,
+      "completed": 60,
+      "owner_n1": 14,
+      "owner_n0": 23
+    },
+    "pending_requests": 0,
+    "fault_order": [
+      "poison-event",
+      "consumer-loss"
+    ]
+  },
+  {
+    "directory": "09-poison-event-then-broker-outage",
+    "exploratory": false,
+    "counts": {
+      "offered": 60,
+      "submitted": 60,
+      "entered_deadline": 60,
+      "entered_queue": 60,
+      "peak_queue:all": 2,
+      "entered_retry": 60,
+      "entered_attempt-timeout": 60,
+      "transport_attempts": 60,
+      "ai_worker_starts": 60,
+      "peak_ai_worker_active": 2,
+      "accepted_submissions": 60,
+      "ai_worker_completions": 60,
+      "owner_n2": 23,
+      "completed": 60,
+      "owner_n1": 14,
+      "owner_n0": 23
+    },
+    "pending_requests": 0,
+    "fault_order": [
+      "poison-event",
+      "broker-outage"
+    ]
+  },
+  {
+    "directory": "10-consumer-loss-then-broker-outage-then-poison-event",
+    "exploratory": false,
+    "counts": {
+      "offered": 60,
+      "submitted": 60,
+      "entered_deadline": 60,
+      "entered_queue": 60,
+      "peak_queue:all": 2,
+      "entered_retry": 60,
+      "entered_attempt-timeout": 60,
+      "transport_attempts": 60,
+      "ai_worker_starts": 60,
+      "peak_ai_worker_active": 2,
+      "accepted_submissions": 60,
+      "ai_worker_completions": 60,
+      "owner_n2": 23,
+      "completed": 60,
+      "owner_n1": 14,
+      "owner_n0": 23
+    },
+    "pending_requests": 0,
+    "fault_order": [
+      "consumer-loss",
+      "broker-outage",
+      "poison-event"
+    ]
+  },
+  {
+    "directory": "11-consumer-loss-then-poison-event-then-broker-outage",
+    "exploratory": false,
+    "counts": {
+      "offered": 60,
+      "submitted": 60,
+      "entered_deadline": 60,
+      "entered_queue": 60,
+      "peak_queue:all": 2,
+      "entered_retry": 60,
+      "entered_attempt-timeout": 60,
+      "transport_attempts": 60,
+      "ai_worker_starts": 60,
+      "peak_ai_worker_active": 2,
+      "accepted_submissions": 60,
+      "ai_worker_completions": 60,
+      "owner_n2": 23,
+      "completed": 60,
+      "owner_n1": 14,
+      "owner_n0": 23
+    },
+    "pending_requests": 0,
+    "fault_order": [
+      "consumer-loss",
+      "poison-event",
+      "broker-outage"
+    ]
+  },
+  {
+    "directory": "12-broker-outage-then-consumer-loss-then-poison-event",
+    "exploratory": false,
+    "counts": {
+      "offered": 60,
+      "submitted": 60,
+      "entered_deadline": 60,
+      "entered_queue": 60,
+      "peak_queue:all": 2,
+      "entered_retry": 60,
+      "entered_attempt-timeout": 60,
+      "transport_attempts": 60,
+      "ai_worker_starts": 60,
+      "peak_ai_worker_active": 2,
+      "accepted_submissions": 60,
+      "ai_worker_completions": 60,
+      "owner_n2": 23,
+      "completed": 60,
+      "owner_n1": 14,
+      "owner_n0": 23
+    },
+    "pending_requests": 0,
+    "fault_order": [
+      "broker-outage",
+      "consumer-loss",
+      "poison-event"
+    ]
+  },
+  {
+    "directory": "13-broker-outage-then-poison-event-then-consumer-loss",
+    "exploratory": false,
+    "counts": {
+      "offered": 60,
+      "submitted": 60,
+      "entered_deadline": 60,
+      "entered_queue": 60,
+      "peak_queue:all": 2,
+      "entered_retry": 60,
+      "entered_attempt-timeout": 60,
+      "transport_attempts": 60,
+      "ai_worker_starts": 60,
+      "peak_ai_worker_active": 2,
+      "accepted_submissions": 60,
+      "ai_worker_completions": 60,
+      "owner_n2": 23,
+      "completed": 60,
+      "owner_n1": 14,
+      "owner_n0": 23
+    },
+    "pending_requests": 0,
+    "fault_order": [
+      "broker-outage",
+      "poison-event",
+      "consumer-loss"
+    ]
+  },
+  {
+    "directory": "14-poison-event-then-consumer-loss-then-broker-outage",
+    "exploratory": false,
+    "counts": {
+      "offered": 60,
+      "submitted": 60,
+      "entered_deadline": 60,
+      "entered_queue": 60,
+      "peak_queue:all": 2,
+      "entered_retry": 60,
+      "entered_attempt-timeout": 60,
+      "transport_attempts": 60,
+      "ai_worker_starts": 60,
+      "peak_ai_worker_active": 2,
+      "accepted_submissions": 60,
+      "ai_worker_completions": 60,
+      "owner_n2": 23,
+      "completed": 60,
+      "owner_n1": 14,
+      "owner_n0": 23
+    },
+    "pending_requests": 0,
+    "fault_order": [
+      "poison-event",
+      "consumer-loss",
+      "broker-outage"
+    ]
+  },
+  {
+    "directory": "15-poison-event-then-broker-outage-then-consumer-loss",
+    "exploratory": false,
+    "counts": {
+      "offered": 60,
+      "submitted": 60,
+      "entered_deadline": 60,
+      "entered_queue": 60,
+      "peak_queue:all": 2,
+      "entered_retry": 60,
+      "entered_attempt-timeout": 60,
+      "transport_attempts": 60,
+      "ai_worker_starts": 60,
+      "peak_ai_worker_active": 2,
+      "accepted_submissions": 60,
+      "ai_worker_completions": 60,
+      "owner_n2": 23,
+      "completed": 60,
+      "owner_n1": 14,
+      "owner_n0": 23
+    },
+    "pending_requests": 0,
+    "fault_order": [
+      "poison-event",
+      "broker-outage",
+      "consumer-loss"
+    ]
+  }
+]
